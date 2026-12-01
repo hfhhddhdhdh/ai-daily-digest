@@ -119,7 +119,14 @@
     "leaf7684/windows-modern-media-player": "2026-11-30",
     "ash793318/windows-hardware-monitor": "2026-11-30",
     "wquguru/cicada": "2026-11-30",
-    "red2076-arch/waifu2x-image-upscaler-windows": "2026-11-30"
+    "red2076-arch/waifu2x-image-upscaler-windows": "2026-11-30",
+    "quixiai/nvdriver": "2026-12-01",
+    "readmet3xt-lab/foxhound": "2026-12-01",
+    "nwflower/reims-go": "2026-12-01",
+    "kite725/doom-engine-windows": "2026-12-01",
+    "ivory-73/cyberpunk-2077-modding-framework": "2026-12-01",
+    "forge2104/subnautica-multiplayer-mod": "2026-12-01",
+    "wispbyte-28/mesh-network-vpn-windows": "2026-12-01"
   },
   "videos": {
     "BV1ndnu6EE5g": "2026-11-17",
@@ -129,6 +136,7 @@
     "BV1npsQ61ERq": "2026-11-19",
     "BV1ynWm6qEbk": "2026-11-22",
     "BV1pz1tzJE2p": "2026-11-28",
-    "BV18g1MzqESr": "2026-11-29"
+    "BV18g1MzqESr": "2026-11-29",
+    "BV1Ui1uzBELM": "2026-12-01"
   }
 }
