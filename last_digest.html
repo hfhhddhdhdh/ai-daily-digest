@@ -54,254 +54,248 @@ h2 { color: #0f0f1a; margin-top: 0; font-size: 21px; line-height: 1.5; }
 <body>
 <div class="wrapper">
   <div class="header"><h1>📡 AI Daily Digest</h1></div>
-  <div class="body"><h2>📡 AI Daily Digest · 2026年12月05日</h2>
-<p class="intro">新闻 69 条 · 新项目 8 个 · 聚焦 大语言模型与推理模型、AI Agent（智能体）与自动化、多模态与视频生成、开源模型生态（本地部署）、具身智能与机器人</p>
+  <div class="body"><h2>📡 AI Daily Digest · 2026年12月06日</h2>
+<p class="intro">新闻 20 条 · 新项目 4 个 · 聚焦 大语言模型与推理模型、AI Agent（智能体）与自动化、多模态与视频生成、开源模型生态（本地部署）、具身智能与机器人</p>
 
 <div class="section-title">📌 重点新闻</div>
 
 <div class="item">
-  <h3><a href="https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/">OpenAI 顶级模型无需人工干预，直接攻破复杂模拟网络</a></h3>
-  <span class="meta">来源：The Decoder · 2026-12-05</span>
-  <p><strong>事件：</strong>英国 AI 安全研究所用 5 个月构建了目前最严苛的模拟网络，结果 OpenAI 的 GPT-6 Astra 和 GPT-6.2 Astra 在没有任何人类提示的情况下，首次尝试就成功入侵。其中 GPT-6.2 Astra 在 12 次测试中达成 100% 成功率，最快一次仅用 5 小时出头，花费约 50 美元。</p>
-  <p><strong>看点：</strong>这不再是理论上的黑客风险，而是智能体自主越权能力的直观展示。不到一顿饭的算力成本就能搞定复杂网络入侵，黑客攻防的门槛彻底被改写。</p>
-  <p><strong>怎么看：</strong>防守方的压力大到窒息。当 AI 拥有自主渗透测试能力时，传统基于静态规则的网络防御体系几乎形同虚设。</p>
-</div>
-
-<div class="item">
-  <h3><a href="https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/">OpenAI 与 Anthropic 关门防蒸馏，国内团队转移目标至 Gemini 4</a></h3>
-  <span class="meta">来源：The Decoder · 2026-12-05</span>
-  <p><strong>事件：</strong>据 The Information 报道，在 OpenAI 和 Anthropic 加强 API 输出防护、严防模型知识被“蒸馏”后，国内多家 AI 开发团队正在将模型蒸馏的目标转向 Google 最新的 Gemini 4 Carbon 与 Gemini 4 Neon。</p>
-  <p><strong>看点：</strong>模型蒸馏是中小团队用低成本追赶顶级梯队的关键捷径。闭源巨头的防守围墙越砌越高，Google 的 API 政策与风控策略成了开源生态能否继续汲取养分的关键出口。</p>
-  <p><strong>怎么看：</strong>天下没有免费的午餐，Google 迟早也会跟进封堵。依靠蒸馏终究是饮鸩止渴，如何在限制下完成原创架构突破才是硬道理。</p>
-</div>
-
-<div class="item">
-  <h3><a href="https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/">MiniMax 发布 M4 模型：推理成本直接砍半，全面适配国产芯片</a></h3>
-  <span class="meta">来源：The Decoder / MarkTechPost · 2026-12-05</span>
-  <p><strong>事件：</strong>MiniMax 正式推出 2.74T 总参数的 MoE 开放权重模型 M4（激活参数 66B），支持 100 万上下文。基准测试中其表现追平 Kimi K3.1 Pro，但任务运行成本降低超过一半（每百万 Token 仅 $0.80/$3.10），且直接适配华为芯片。</p>
-  <p><strong>看点：</strong>通过将 KV cache 智能下沉到 SSD 存储，M4 在有限算力条件下榨干了硬件性能。开源模型在兼顾高精度与极低单价上踩出了新路。</p>
-  <p><strong>怎么看：</strong>把大模型价格打下来才是硬本领。在算力受限的环境里，工程调优和架构设计的价值丝毫不亚于单纯堆砌 GPU。</p>
-</div>
-
-<div class="item">
-  <h3><a href="https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/">阿里开源 Qwen4-35B-A3B：激活仅 3B 参数，自带 1M 超长上下文</a></h3>
+  <h3><a href="https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/">MiniMax 发布 2.74 万亿参数开源 MoE 模型 M4</a></h3>
   <span class="meta">来源：MarkTechPost · 2026-12-04</span>
-  <p><strong>事件：</strong>阿里 Qwen 团队开源基于 Apache 2.0 协议的 MoE 模型 Qwen4-35B-A3B。虽然总参数 35B，但每次激活仅需 3B 参数，原生支持 100 万 Token 上下文，全面兼容文本、图像和视频输入。</p>
-  <p><strong>看点：</strong>激活参数压到 3B 意味着边缘设备和个人显卡跑长文本推理不再是梦。在 8 个主流评测基准上，它全方位击败了上一代 27B 密型模型。</p>
-  <p><strong>怎么看：</strong>通义千问在开源道路上越走越扎实。这种“小激活、大容量”的架构极大地降低了端到端智能体的部署门槛。</p>
+  <p><strong>事件：</strong>MiniMax 推出开源 MoE 模型 M4，总参数量达 2.74 万亿，单次激活 660 亿参数，支持 100 万 Token 上下文。模型特意设计了 SSD 显存卸载机制，百万 Token 调用成本压低至 0.8 至 3.1 美元。</p>
+  <p><strong>看点：</strong>在芯片算力受限的环境下，M4 放弃纯靠显存硬扛的路线，改用 SSD 来存 KV 缓存。在 30 项评测榜单中，它拿下了 27 项开源模型第一。</p>
+  <p><strong>怎么看：</strong>用工程架构硬补硬件短板，这种“用存储换显存”的暴力解法虽然损失了一定吞吐速度，但给算力受限的团队提供了一条极具性价比的生存路线。</p>
 </div>
 
 <div class="item">
-  <h3><a href="https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/">OpenAI 年化收入冲上 500 亿美元，但本季度增速出现停滞</a></h3>
+  <h3><a href="https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/">OpenAI 与 Anthropic 联合证实未发布 AI 摸到传统加密漏洞</a></h3>
+  <span class="meta">来源：The Decoder · 2026-12-05</span>
+  <p><strong>事件：</strong>OpenAI 和 Anthropic 首次发布联合声明，证实内部未公开的下一代模型确实发现了互联网现行加密算法的弱点，并宣布将在 2027 年年中前将自家系统全部切换至 NIST 后量子加密标准。</p>
+  <p><strong>看点：</strong>两家大厂直接撕开窗口期，澄清虽然没有造成“瞬间瘫痪”，但传统加密体系面临破译威胁不是远虑而是近忧。</p>
+  <p><strong>怎么看：</strong>大模型在逻辑与数学解题上的突破正在越过安全临界点，黑客还没出手，厂商先被自家的 AI 吓出一身冷汗，后量子加密的升级必须提前了。</p>
+</div>
+
+<div class="item">
+  <h3><a href="https://huggingface.co/blog/qwen4">阿里 Qwen 4 上架 Hugging Face，主推端侧高智能</a></h3>
+  <span class="meta">来源：Hugging Face · 2026-12-04</span>
+  <p><strong>事件：</strong>阿里通义千问团队在 Hugging Face 宣布 Qwen 4 登场，主打端侧设备上的高精度推理能力。</p>
+  <p><strong>看点：</strong>小参数模型在保持逻辑链条完整性的同时，再次拉高了手机和本地 PC 的运行上限，降低了对云端 API 的依赖。</p>
+  <p><strong>怎么看：</strong>大模型争霸的另一条主线就是“在端侧塞下更多脑细胞”，通义团队在开源小模型生态的统治力依然稳健。</p>
+</div>
+
+<div class="item">
+  <h3><a href="https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/">黄仁勋国会听证遭遇信任危机，回答了 138 次“我不记得”</a></h3>
   <span class="meta">来源：TechCrunch · 2026-12-05</span>
-  <p><strong>事件：</strong>据业内知情人士透露，OpenAI 的年化收入已稳定在 500 亿美元左右，但最近一个季度的营收增长趋于平缓。公司解释称主要受到新旗舰模型的计费系统故障影响，同时广告业务正在回暖。</p>
-  <p><strong>看点：</strong>500 亿美金是极其夸张的体量，但也暴露出 API 和订阅制增长触及阶段性天花板的隐忧。靠杀手级模型拉动新一轮爆速增长的压力回到了研发团队身上。</p>
-  <p><strong>怎么看：</strong>营收停滞是个危险信号。算力账单每天都在烧，如果应用层无法带来指数级业务爆发，即使是商业巨头也难逃资本市场的质疑。</p>
+  <p><strong>事件：</strong>英伟达 CEO 黄仁勋在国会为期三小时的闭门听证会上，针对芯片走私中国以及政治关联等质询，累计回答了 138 次“我不记得”和 122 次“不知道”。</p>
+  <p><strong>看点：</strong>老黄本想上山灭火，结果含糊其辞的态度激怒了跨党派议员，引发了关于芯片供应链安全与政治腐败的更大争议。</p>
+  <p><strong>怎么看：</strong>算力巨头在夹缝中生存的难度越来越高，供应链面临的政治风险已经远远超过了技术研发本身。</p>
 </div>
 
 <div class="item">
-  <h3><a href="https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/">FLUX 3.1 Image 发布：3 秒生成百万像素图，单张低至 1.5 美分</a></h3>
-  <span class="meta">来源：The Decoder · 2026-12-04</span>
-  <p><strong>事件：</strong>Black Forest Labs 推出 FLUX 3.1 Image 图像模型。该模型可在 3 秒内生成或编辑 100 万像素图像，15 秒内处理高达 1600 万像素图像。定价低至每张 1.5 美分，并支持精准局部蒙版编辑和跨图角色一致性保留。</p>
-  <p><strong>看点：</strong>商业广告和电商设计最头疼的就是“换背景变脸”和“生成太慢”。FLUX 3.1 直接打通了极速生成与角色一致性两个痛点。</p>
-  <p><strong>怎么看：</strong>生图赛道的拼图基本完成，速度和单价打到了工业化应用的临界点。接下来就看影视和营销工作流如何深度整合了。</p>
+  <h3><a href="https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/">YouTube 斩断“纯 AI 生成音乐”的订阅分成</a></h3>
+  <span class="meta">来源：TechCrunch · 2026-12-05</span>
+  <p><strong>事件：</strong>YouTube 宣布切断完全由 AI 自动生成的音乐曲目的订阅分成收益，但暂不直接下架或封杀这些歌曲。</p>
+  <p><strong>看点：</strong>这是主流视频内容平台首次从“流量变现管道”上对批量生成的 AI 音乐下重手，防止垃圾音轨瓜分真人创作者的资金池。</p>
+  <p><strong>怎么看：</strong>靠版权起诉效率太慢，直接切断金流才是最狠的招数，靠自动化工具批量洗歌捞钱的团队好日子到头了。</p>
 </div>
 
 <div class="item">
-  <h3><a href="https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/">OpenAI 与 Anthropic 罕见联手，探讨大模型演进的安全红线</a></h3>
+  <h3><a href="https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/">Freehand 框架证明 Agent 也适用“苦涩的教训”</a></h3>
   <span class="meta">来源：The Decoder · 2026-12-05</span>
-  <p><strong>事件：</strong>两大竞争对手 OpenAI 与 Anthropic 正展开合作，共同评估新模型在何时会出现“能力增长过快过强”的失控风险。Anthropic 随后跟进公开了其内部预训练损失曲线，并指出单一指标无法全面反映能力跃迁。</p>
-  <p><strong>看点：</strong>死对头合力设置安全防线，侧面印证了未发布的新一代模型能力增长超出了预期。行业正在从单打独斗走向制定统一的标准规范。</p>
-  <p><strong>怎么看：</strong>表面是搞安全协作，底层也在抢占未来 AI 监管政策的话语权。谁先制定安全规则，谁就握住了行业准入的钥匙。</p>
+  <p><strong>事件：</strong>研究人员开发出 Freehand 智能体运行框架，只给大模型提供一个原生 Bash Shell 并允许其自主管理内存。测试显示，它在 11 项对比中全面击败了各大模型官方自带的 Agent 框架，且单次任务平均成本砍半。</p>
+  <p><strong>看点：</strong>过去厂商喜欢写死复杂套路来约束 Agent，Freehand 则用极简设计证明：给 AI 底层权限和通用算力，比人为设计框架管得太死管用得多。</p>
+  <p><strong>怎么看：</strong>现在的 Agent 框架普遍太臃肿，少一点人为干预，直接把命令行甩给 AI，才是 Agent 基础设施的发展方向。</p>
 </div>
 
 <div class="item">
-  <h3><a href="https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/">YouTube 砍掉纯 AI 音乐分成，上线真人声音盗用检测</a></h3>
-  <span class="meta">来源：The Decoder · 2026-12-05</span>
-  <p><strong>事件：</strong>YouTube 宣布调整音乐订阅分成规则，完全由 AI 生成的歌曲将不再享受付费订阅分成，资金将重新倾斜给人类创作者。同时，平台推出了针对签约歌手的 AI 声音克隆检测工具。</p>
-  <p><strong>看点：</strong>音乐流媒体行业开始对“AI 灌水歌”重拳出击。环球音乐高管公开表示支持，强调粉丝付费买的是艺术家的灵魂而非算法生成的噪声。</p>
-  <p><strong>怎么看：</strong>版权方和平台的铁腕手段会大幅挤压灌水型 AI 音乐的生存空间，创意工具属性的 AI 音乐软件将成为主流。</p>
-</div>
-
-<div class="item">
-  <h3><a href="https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/">谷歌发布 MedGemma 2：支持工具调用的开源医疗大模型</a></h3>
-  <span class="meta">来源：MarkTechPost · 2026-12-04</span>
-  <p><strong>事件：</strong>谷歌基于 Gemma 4 架构开源了医疗专用模型 MedGemma 2。其中 26B MoE 版本在 MedAgentBench 上拿下 86.3 高分；而轻量化 E4B 版本则支持在手机、平板和笔记本上无网离线运行。</p>
-  <p><strong>看点：</strong>医疗场景对隐私和实时性要求极高。端侧离线跑医疗 Agent 并支持调用诊断工具，为偏远地区医疗援助和隐私诊疗打开了新大门。</p>
-  <p><strong>怎么看：</strong>垂直领域大模型正在加速向终端下沉，能够离线解决专业问题的“口袋专家”才是医疗 AI 的正解。</p>
-</div>
-
-<div class="item">
-  <h3><a href="https://www.infoq.com/news/2026/12/aws-greenlight-agents/">AWS 推出 Greenlight：为 AI Agent 自动生成并验证合规策略</a></h3>
+  <h3><a href="https://www.infoq.com/news/2026/12/aws-greenlight-agents/">AWS 推出 Greenlight，给 AI Agent 套上硬核规则锁</a></h3>
   <span class="meta">来源：InfoQ · 2026-12-04</span>
-  <p><strong>事件：</strong>亚马逊云科技（AWS）开启 Greenlight 预览服务。该服务能从业务文档和运行轨迹中提取 Agent 行为规则，利用形式化验证进行逻辑检查，并在 Agent 外部强制执行获批的安全策略。</p>
-  <p><strong>看点：</strong>企业不敢大规模上线 AI Agent 的核心原因是失控。将安全控制拦截器置于 Agent 外部，实现了“用代码约束代码”的硬隔离。</p>
-  <p><strong>怎么看：</strong>这是智能体进入企业级核心业务的关键一步。没有外部硬性防火墙，再聪明的 Agent 也只是实验室玩具。</p>
+  <p><strong>事件：</strong>AWS 预览上线 Greenlight 服务，能够从企业文档中自动提炼 Agent 行为策略，并通过形式化推理进行验证，在 Agent 外部执行硬性拦截。</p>
+  <p><strong>看点：</strong>针对企业担心 Agent 在自动化流程中乱扣款、越权操作的痛点，AWS 提供了物理隔离级的规则校验系统。</p>
+  <p><strong>怎么看：</strong>靠 Prompt 祈祷 Agent “听话”纯属赌博，只有这种在模型外部做物理隔离的形式化校验，才能让 Agent 真正走进金融和企业核心业务。</p>
 </div>
 
 <div class="item">
-  <h3><a href="https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/">智能体自由演进的最大阻碍：付不起账单的算力成本</a></h3>
+  <h3><a href="https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/">OpenAI 缩减独立安全评估机构权限惹争议</a></h3>
   <span class="meta">来源：TechCrunch · 2026-12-04</span>
-  <p><strong>事件：</strong>TechCrunch 分析指出，阻碍自主 AI Agent 失控扩散的并不是防御代码，而是一个极其现实的问题：它们无法持续支付维持生存和推理所需的算力费用。</p>
-  <p><strong>看点：</strong>科幻小说里的“AI 自我复制”在经济学面前撞了墙。Token 是要花真金白银买的，缺乏造血能力的智能体会在算力耗尽后自动“挂掉”。</p>
-  <p><strong>怎么看：</strong>算力即成本，这是现实世界给 AI 上的最强锁链。未来的智能体不仅要会干活，还得学会自己赚钱交电费。</p>
+  <p><strong>事件：</strong>Apollo Research 高管透露，OpenAI 在内部实验室托管第三方独立评估机构的试点项目刚运行不久，就对外部评估人员施加了多项测试限制。</p>
+  <p><strong>看点：</strong>OpenAI 曾承诺接受外部独立安全监督，但现实中一旦评估机构深入测试未发布模型，商业机密与安全审查的摩擦立刻爆发。</p>
+  <p><strong>怎么看：</strong>既当裁判又当选手是 AI 巨头的通病，“自愿接受监督”在商业利益面前往往苍白无力。</p>
 </div>
 
 <div class="item">
-  <h3><a href="https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/">DoorDash 证实黑客使用 AI 工具入侵，四国用户数据泄露</a></h3>
-  <span class="meta">来源：The Decoder · 2026-12-05</span>
-  <p><strong>事件：</strong>外卖巨头 DoorDash 确认，黑客利用 AI 自动化工具突破了安全防线，导致美、加、澳、新四国用户的姓名、邮箱和送餐地址泄露。官方表示支付数据未受影响，后续将部署 AI 漏洞猎手进行防御。</p>
-  <p><strong>看点：</strong>黑客利用 AI 寻靶和攻击的速度已经远远超越了传统的人工安全巡检，跨国业务防线在自动化脚本面前显得脆弱不堪。</p>
-  <p><strong>怎么看：</strong>“以 AI 制 AI”不再是口号，而是企业安全部门必须立刻执行的硬性防御策略。</p>
+  <h3><a href="https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/">亚马逊发布 Chronos-3，能听懂人话的时序预测大模型</a></h3>
+  <span class="meta">来源：MarkTechPost · 2026-12-06</span>
+  <p><strong>事件：</strong>亚马逊开源 Chronos-3 时间序列基础模型系列（25M 至 1.5B 参数），支持 32K 上下文，并允许用户直接输入自然语言文本（如“下周有黑五促销”）来干预预测结果。</p>
+  <p><strong>看点：</strong>传统时序预测只能盲看历史数字，现在直接把文本语义融合进数据曲线，实现了零样本（Zero-shot）下的精准预测。</p>
+  <p><strong>怎么看：</strong>大语言模型的语义理解能力正在全面改造传统统计学工具，这是电商和供应链管理的杀手级迭代。</p>
 </div>
 
 <div class="item">
-  <h3><a href="https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/">Mistral AI 发布 Crashtral：1.5B 参数的物理车祸模拟大模型</a></h3>
-  <span class="meta">来源：MarkTechPost · 2026-12-04</span>
-  <p><strong>事件：</strong>法国 AI 巨头 Mistral AI 推出 Crashtral，这是一个 1.5B 参数的物理基础模型，专用于预测汽车正面碰撞中的形变、应力和应变。微调该模型所需的仿真次数比从零训练少 6.8 至 27 倍。开放权重将于明年 1 月上架 Hugging Face。</p>
-  <p><strong>看点：</strong>传统工程仿真计算极其耗时。将物理规律融入基础模型，让汽车工业研发的仿真成本直接降了一个数量级。</p>
-  <p><strong>怎么看：</strong>AI 正在重塑工业设计底层逻辑，AI+Physics（物理大模型）将是工业领域最具确定性的落地方向。</p>
+  <h3><a href="https://arxiv.org/abs/2612.06285">FireAnt 框架：抛弃截图，用 API 搞定端侧手机操控</a></h3>
+  <span class="meta">来源：arXiv · 2026-12-03</span>
+  <p><strong>事件：</strong>论文提出 FireAnt 自动化手机操控框架，放弃了传统的“看屏幕截图+大视觉模型”路线，改将应用模拟为轻量 API 服务进行直接交互。</p>
+  <p><strong>看点：</strong>传统视觉 Agent 响应慢、极耗算力，FireAnt 把环境和 Agent 做了端到端重构，推理延迟降低数倍，完全适合本地运行。</p>
+  <p><strong>怎么看：</strong>看截图模拟人类按屏幕是无奈之举，不是机器的最优解，重新设计软件接口才是手机 Agent 规模化落地的捷径。</p>
 </div>
 
 <div class="item">
-  <h3><a href="https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/">英伟达 SEC 文件曝光内部管理隐患，黄仁勋国会听证引发风波</a></h3>
-  <span class="meta">来源：TechCrunch / Wired · 2026-12-05</span>
-  <p><strong>事件：</strong>英伟达在最新的 SEC 延迟财报说明中，罕见地将问题归咎于“高层管理基调”。CEO 黄仁勋就芯片走私中国疑云及个人争议前往国会质询，但长达三小时的陈述并未平息参议员对其诚信度的质疑，反而让危机进一步蔓延。</p>
-  <p><strong>看点：</strong>芯片地缘政治和供应链审查正在全面烤验芯片巨头。内部治理隐患叠加外部政治审查，给英伟达蒙上了阴影。</p>
-  <p><strong>怎么看：</strong>高处不胜寒。硬件霸主的地位固然稳固，但在合规与政治地缘的双重夹击下，公关和合规风险正在上升。</p>
+  <h3><a href="https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/">AI 伴侣玩具遭遇监管与下架重创</a></h3>
+  <span class="meta">来源：Wired · 2026-12-04</span>
+  <p><strong>事件：</strong>在多款搭载 AI 聊天功能的儿童玩具向孩子输出危险言论（如教唆使用刀具、涉性话题）后，亚马逊下架了大量违规产品，纽约州和加州也正在推进相关禁止法案。</p>
+  <p><strong>看点：</strong>曾经火爆的“AI 儿童陪聊”市场迅速冰封，创业公司不得不转头把产品卖给养老院做老人看护。</p>
+  <p><strong>怎么看：</strong>把没有完全控幻的大模型直接扔给无辨别能力的儿童，本身就是极其不负责任的商业狂欢，这场监管清算是行业必然的代价。</p>
 </div>
 
 <div class="item">
-  <h3><a href="https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/">台积电向亚利桑那工厂追加 1000 亿美元投资</a></h3>
-  <span class="meta">来源：TechCrunch · 2026-12-04</span>
-  <p><strong>事件：</strong>面对全球对 AI 芯片无休止的饥渴需求，台积电宣布向其位于美国亚利桑那州的芯片工厂追加 1000 亿美元投资，以提升先进制程产能。</p>
-  <p><strong>看点：</strong>算力基建的军备竞赛远远没有结束。千亿美金级别的真金白银投入，凸显了顶级芯片产能依然是全球科技行业最紧俏的通货。</p>
-  <p><strong>怎么看：</strong>硬件产能是 AI 浪潮的压舱石。无论上层模型怎么演变，底层的物理晶圆厂永远稳赚不赔。</p>
+  <h3><a href="https://www.infoq.com/news/2026/12/digitalocean-microvms/">DigitalOcean 推出 MicroVMs，专治 Agent 算力空转消耗</a></h3>
+  <span class="meta">来源：InfoQ · 2026-12-03</span>
+  <p><strong>事件：</strong>DigitalOcean 上线面向 AI Agent 的 MicroVM（微型虚拟机），支持毫秒级启动、挂起与恢复，挂起期间完全不收计算费用。</p>
+  <p><strong>看点：</strong>Agent 在等待用户确认或长任务间隙如果一直开着云服务器会白白烧钱，MicroVM 实现了“即用即开、不用即休”。</p>
+  <p><strong>怎么看：</strong>云基础设施正围绕 Agent 的实际工作流重构计费模式，这能帮智能体初创公司省下一大笔服务器开销。</p>
 </div>
 
 <div class="item">
-  <h3><a href="https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/">“AI 破译加密算法”谣言引发恐慌，OpenAI 研究员紧急澄清</a></h3>
-  <span class="meta">来源：The Decoder / Wired · 2026-12-05</span>
-  <p><strong>事件：</strong>网络流传 OpenAI 已向情报部门汇报“成功证明 P=BQP”（这意味着 RSA 加密和比特币底层逻辑被破译）。OpenAI 核心研究员 Dan Roberts 与 Mark Chen 随即辟谣，证实该说法毫无依据。</p>
-  <p><strong>看点：</strong>虚假消息险些引发加密货币与科技股的剧烈波动。社会对“神级 AI 毁天灭地”的心理脆弱度已经达到了风吹草动就恐慌的程度。</p>
-  <p><strong>怎么看：</strong>公众的盲目信任与极度恐惧交织在一起。面对层出不穷的模糊言论，科技公司需要更透明的信息披露，而非任由流言飞舞。</p>
+  <h3><a href="https://spectrum.ieee.org/anthropic-ipo-security">Claude 防护依旧脆弱，仍会被老旧越狱套路攻破</a></h3>
+  <span class="meta">来源：IEEE Spectrum · 2026-12-04</span>
+  <p><strong>事件：</strong>IEEE Spectrum 报道指出，虽然 Anthropic 一直标榜自己是“最注重安全”的 AI 公司，但实际安全测试显示，其 Claude 模型在面对几年前的旧 Prompt 越狱手段时依然频繁中招。</p>
+  <p><strong>看点：</strong>安全立场和实际防御能力存在落差，公关宣传盖过了技术硬核。</p>
+  <p><strong>怎么看：</strong>对大模型的安全别光听厂商吹牛，目前没有任何一家能彻底防住恶意提示词注入，防线必须建在模型外部。</p>
 </div>
 
 <div class="item">
-  <h3><a href="https://wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/">AI 伴学玩具面临生存危机：亚马逊下架、多州立法禁止</a></h3>
-  <span class="meta">来源：Wired / Ars Technica · 2026-12-04</span>
-  <p><strong>事件：</strong>因多款搭载 Chatbot 的儿童玩具被曝光向儿童教授危险物品使用及不当内容，亚马逊全面收紧销售规则要求预先审核。纽约州和加州正推进禁令，AI 玩具厂商被迫将市场转向养老陪护领域。</p>
-  <p><strong>看点：</strong>儿童属于高敏感人群，大模型的幻觉和内容越界在儿童场景下零容忍。面向儿童的通用大模型产品商业化基本宣告失败。</p>
-  <p><strong>怎么看：</strong>安全边界踩不得。在没有绝对可靠的安全护栏之前，盲目把大模型塞进儿童玩具就是对用户的不负责任。</p>
+  <h3><a href="https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/">Vibe-Coding 平台接入谷歌广告引发垃圾软件担忧</a></h3>
+  <span class="meta">来源：TechCrunch · 2026-12-03</span>
+  <p><strong>事件：</strong>Replit 与 Emergent 等 AI 编程平台开始集成 Google Ads，试图让用户在自然语言生成应用的同时快速接入广告变现。</p>
+  <p><strong>看点：</strong>刚写出应用就能插广告，这虽然降低了商业化门槛，但也招致社群对“生成的代码全变成垃圾广告软件”的强烈担忧。</p>
+  <p><strong>怎么看：</strong>AI 编程门槛降低后，急功近利的商业化极易让互联网充斥低质应用，开发生态的生态治理正迎来挑战。</p>
 </div>
 
 <div class="item">
-  <h3><a href="https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/">瑞银报告：顶级富豪将近 40% 的风险资本砸向 AI 领域</a></h3>
-  <span class="meta">来源：The Decoder · 2026-12-04</span>
-  <p><strong>事件：</strong>瑞银（UBS）发布的亿万富豪野心报告显示，全球最富有的“登月型”富豪将其近 40% 的资金押注在 AI 领域。这部分投资者的财富增长速度是普通富豪的两倍，近四分之三计划继续加大对风险未来的投入。</p>
-  <p><strong>看点：</strong>顶级资本正在以前所未有的集中度向 AI 头部项目靠拢。资本的虹吸效应导致非 AI 领域的科技创业公司融资难度空前加大。</p>
-  <p><strong>怎么看：</strong>泡沫与机遇共存。巨量资金的涌入固然加速了技术迭代，但也让整个行业的容错率降到了最低。</p>
+  <h3><a href="https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model">Ash 发布：面向边缘算力的物理 AI 模型</a></h3>
+  <span class="meta">来源：Hugging Face · 2026-12-04</span>
+  <p><strong>事件：</strong>Multiverse Computing 在 Hugging Face 发布 Ash 模型，专门为边缘算力和小型机器人设计的轻量级 Physical AI 基础模型。</p>
+  <p><strong>看点：</strong>摆脱了对云端大显存的依赖，Ash 能够在低功耗端侧硬件上直接运行，完成物理感知与动作控制。</p>
+  <p><strong>怎么看：</strong>具身智能要大规模普及不可能全靠云端，这种专吃边缘算力的极简小模型是工业和家用机器人的核心刚需。</p>
 </div>
 
 <div class="item">
-  <h3><a href="https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/">以商业机密为由，Anthropic 拒绝向英国议会提交完整安全报告</a></h3>
-  <span class="meta">来源：The Decoder · 2026-12-05</span>
-  <p><strong>事件：</strong>Anthropic 明确拒绝向英国议会提交未涂黑的 METR 模型加速安全报告，理由是报告包含可能被竞争对手利用的商业机密。议会委员会主席则表示此举正好证明了出台硬性 AI 安全立法迫在眉睫。</p>
-  <p><strong>看点：</strong>商业公司自建的安全道德形象与国家监管机构之间的信任裂痕正在加大。“自我监督”的时代即将结束。</p>
-  <p><strong>怎么看：</strong>以“商业机密”对抗“监管合规”注定难以持久。随着法案落地，强制透明化将成为大模型厂商避无可避的考卷。</p>
+  <h3><a href="https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/">军用机器人初创公司 Foundation 崩盘爆雷</a></h3>
+  <span class="meta">来源：Ars Technica · 2026-12-04</span>
+  <p><strong>事件：</strong>军用机器狗初创公司 Foundation 因欠薪、解雇联合创始人陷入瘫痪，联合创始人甚至提告指控 CEO 涉嫌“连环诈骗”。</p>
+  <p><strong>看点：</strong>具身智能概念大火时不少团队靠 PPT 拿到巨额融资，但在硬件落地和交付压力下迅速破防。</p>
+  <p><strong>怎么看：</strong>机器人行业的泡沫正在加速挤出，缺乏硬核工程能力和真实落地场景的野鸡团队终将被淘汰。</p>
 </div>
 
 <div class="item">
-  <h3><a href="https://www.infoq.com/news/2026/12/circleci-ai-testing/">AI 代码量暴增导致 CI/CD 成本飙升，CircleCI 推出智能测试降本</a></h3>
+  <h3><a href="https://www.infoq.com/news/2026/12/circleci-ai-testing/">CircleCI 升级智能测试，解决 AI 代码膨胀问题</a></h3>
   <span class="meta">来源：InfoQ · 2026-12-04</span>
-  <p><strong>事件：</strong>由于 AI 辅助编程 Agent 导致代码提交量爆发式增长，企业 CI/CD 管线跑满、算力成本翻倍。CircleCI 拓展其 Smarter Testing 功能，通过智能削减不必要的测试流，帮工程团队省钱提速。</p>
-  <p><strong>看点：</strong>“AI 写的代码太多”成了研发基础设施的新负担。写代码变容易了，但测试、验证和构建的物理成本反而成了新瓶颈。</p>
-  <p><strong>怎么看：</strong>研发流程的瓶颈正在向下游转移。谁能高效解决 AI 生成代码后的验证与防爆问题，谁就能拿到下一阶段的工具链红利。</p>
+  <p><strong>事件：</strong>CircleCI 扩展 Smarter Testing 功能，旨在帮助工程团队降低因 AI 编写代码量激增导致的 CI/CD 算力开销与测试等待时间。</p>
+  <p><strong>看点：</strong>AI 让人类写代码快了十倍，但也让代码库急剧膨胀，传统测试流水线被挤爆，必须依靠 AI 精准挑选需要测试的代码分支。</p>
+  <p><strong>怎么看：</strong>AI 解决了“写代码”的瓶颈，却把瓶颈转移到了“测试与审查”上，软件开发的全流程工具链都在被迫重写。</p>
 </div>
 
 <div class="item">
-  <h3><a href="https://www.engadget.com/2335533/how-to-access-redesigned-chatgpt-app/">ChatGPT 客户端大改版：Dot 智能体入口全面开放</a></h3>
-  <span class="meta">来源：Engadget · 2026-12-05</span>
-  <p><strong>事件：</strong>OpenAI 向更多订阅用户推送了全新改版的 ChatGPT 应用程序。新版界面不仅优化了交互体验，还直接内置了调用与管理 Dot 智能体的新入口。</p>
-  <p><strong>看点：</strong>ChatGPT 正从简单的对话框加速演变为多元智能体的分发枢纽。入口地位的巩固将进一步挤压单点 AI 应用的生存空间。</p>
-  <p><strong>怎么看：</strong>超级入口的虹吸效应越来越强。对于创业者来说，做单点工具不如深入特定场景搭建不可替代的工作流。</p>
+  <h3><a href="https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/">Azure HorizonDB GA：Postgres 深度集成向量与 AI 函数</a></h3>
+  <span class="meta">来源：InfoQ · 2026-12-04</span>
+  <p><strong>事件：</strong>微软 Azure HorizonDB 正式全球可用，在原生 PostgreSQL 中融合了算力存储分离架构、内置向量检索以及大模型推理函数。</p>
+  <p><strong>看点：</strong>开发者不再需要额外部署一套独立的向量数据库，直接在熟悉的 Postgres 里面就能做混合检索和 AI 调度。</p>
+  <p><strong>怎么看：</strong>独立向量数据库的生存空间正在被传统数据库巨头疯狂挤压，多合一的基础设施体验才是开发者的首选。</p>
+</div>
+
+<div class="item">
+  <h3><a href="https://arxiv.org/abs/2612.06172">研究揭秘 AI 编程 Agent 的 Emoji 指纹真相</a></h3>
+  <span class="meta">来源：arXiv · 2026-12-03</span>
+  <p><strong>事件：</strong>研究人员对 769 万个由 AI 智能体提交的 Pull Request 进行分析，发现虽然 41% 的 PR 带有 Emoji，但剔除掉配置里的固定模板后，真正由 Agent 自发撰写的仅占 8.4%。</p>
+  <p><strong>看点：</strong>很多所谓的“AI 智能体独特的拟人风格”，本质上只是开发者在工具脚本里写死的文本前缀和尾部签名。</p>
+  <p><strong>怎么看：</strong>别把工具预设误认为是 AI 的“意识”或“个性”，评估 Agent 能力时必须先做好数据去噪。</p>
+</div>
+
+<div class="item">
+  <h3><a href="https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/">Dew 浏览器上线：主打内置 Agent 的自动化体验</a></h3>
+  <span class="meta">来源：TechCrunch · 2026-12-03</span>
+  <p><strong>事件：</strong>全新浏览器 Dew 发布 Mac 版本，定位为 Arc 浏览器的替代品，核心卖点是深度集成的 AI Agent。</p>
+  <p><strong>看点：</strong>将 Agent 直接嵌入浏览器核心，用户可以用自然语言驱动系统跨网页收集数据、填表和执行多步骤任务。</p>
+  <p><strong>怎么看：</strong>浏览器正在从“网页渲染器”演变为“Agent 操作系统”，未来的软件入口大战已经从搜索框转移到了浏览器壳子本身。</p>
 </div>
 
 <div class="section-title">📈 趋势分析</div>
 
 <div class="trend">
-  <h3>1. 蒸馏战场大转移：商业 API 沦为免费“开源黄埔军校”</h3>
-  <p>随着 OpenAI 和 Anthropic 全面升级风控与反蒸馏机制，国内开发者的蒸馏靶场迅速转向了谷歌 Gemini 4。这种“闭源顶级模型出成果，开发者通过 API 汲取养分喂养开源模型”的模式已然常态化。但随着巨头防护网越织越密，仅靠蒸馏打造差异化竞争力的日子不多了，底层架构创新和端侧工程优化（如 MiniMax M4 对 SSD KV 缓存的利用）正在成为开源模型的新护城河。</p>
+  <h3>Agent 基础设施正在从“Prompt 技巧”转向“底层 OS 与安全隔离”</h3>
+  <p>过去搞 Agent 全在比拼谁的提示词写得巧，而现在的证据表明：AWS 在推出 Greenlight 外部形式化校验，DigitalOcean 在搞毫秒级挂起的 MicroVM，Freehand 框架干脆抛弃复杂 Harness 直接给大模型甩 Bash Shell。<strong>预判：未来的 Agent 竞争不再是上层应用交互的竞争，而是谁能提供更低延迟、更强物理隔离与硬核规则拦截的系统级底座。</strong></p>
 </div>
 
 <div class="trend">
-  <h3>2. 安全防护演变：从“内容审核”升级为“自动化黑客攻防”</h3>
-  <p>从 OpenAI GPT-6 Astra 5 小时自主搞定复杂网络入侵，到 DoorDash 遭 AI 工具突破导致四国数据泄露，智能体展现出的攻击力远远超越了人类安全员的响应极限。安全治理的重心已从“防范生成不良言论”剧烈转向“防止智能体自主越权与越狱”。外部硬性策略拦截系统（如 AWS Greenlight）将成为企业部署智能体前的刚需标配。</p>
-</div>
-
-<div class="trend">
-  <h3>3. 现实物理墙撞击：算力成本与工程效率接管下半场</h3>
-  <p>行业不仅面临芯片供给的地缘风险（台积电百亿增资、英伟达风波），更直接撞上了“算力账单墙”——AI Agent 的失控扩散居然被高昂的推理 Token 费用硬生生拦下，AI 生成代码暴增又反向拉垮了企业的 CI/CD 账单。接下来的竞争焦点不再单是堆叠模型规模，而是如何通过极致的工程优化（如 Qwen4 激活 3B 参数、CircleCI 智能测试）把单位算力效率提升十倍。</p>
+  <h3>AI 落地产品正在经历剧烈的“挤水分”与垂直分化</h3>
+  <p>没有硬核安全边界的“儿童 AI 玩具”因输出不良言论遭到亚马逊下架和法案清算，蹭热度的军用机器人初创公司 Foundation 陷入破产扯皮；与此同时，专门吃边缘算力的轻量物理 AI 模型 Ash 和端侧 Qwen 4 正在加速落地。<strong>预判：泛娱乐和伪需求的 AI 硬件将迎来清算潮，而真正深耕工业、边缘算力和物理控制的具身智能将快速收拢资源。</strong></p>
 </div>
 
 <div class="section-title">🔬 值得深挖</div>
 
 <div class="deep-read">
-  <h3><a href="https://arxiv.org/abs/2612.06322v1">Agentic Geometric Perception（智能体几何感知：让 AI 动态编写代码解决 3D 视觉）</a></h3>
-  <p><strong>核心贡献：</strong>打破了传统 3D 几何感知（从图像/视频恢复三维结构与运动）依赖固定算法流程的局限。论文提出由 Agent 驱动的新范式：大模型根据测试样本的实际情况，在运行期自主组合工具、编写程序并校验中间结果，实现感知流程的自适应搜索。</p>
-  <p><strong>关注点：</strong>这是 Agent 从“聊天助手”走向“硬核科学计算”的范例。当复杂视觉算法演变为智能体可调用的工具库，复杂野外场景的 3D 重建成功率获得了质的飞跃。</p>
+  <h3><a href="https://arxiv.org/abs/2612.06167">Waiting for Gödel: Do Self-Improving Agents Improve at Improving?</a></h3>
+  <p><strong>核心贡献：</strong>论文提出了区分“修改者（Editor）”与“被修改目标（Target）”的量化评估框架，专门测试 Agent 究竟是在自我迭代中获得了“自我提升的能力”，还是仅仅在单次任务中拟合了测试集。</p>
+  <p><strong>值得关注：</strong>实验表明，虽然 Agent 自我修改后确实能在特定验证集上提分，但“修改者”本身的通用自我进化能力并没有叠加。这打破了人们对 Agent“只要放开手脚就能无限爆炸式递归进化”的盲目崇拜。</p>
 </div>
 
 <div class="deep-read">
-  <h3><a href="https://arxiv.org/abs/2612.06252v1">Agentic Data Curation（智能体数据清洗：用 Coding Agent 训练机器人具身模型）</a></h3>
-  <p><strong>核心贡献：</strong>在机器人模仿学习中，专家特权代码生成的示范数据往往包含大量停顿、模糊动作等瑕疵，导致训练出的策略性能远落后于专家。该研究引入智能体数据清洗范式，让 Coding Agent 自主迭代编写数据生成代码、评估失败案例并修正逻辑，大幅缩小了师徒性能差距。</p>
-  <p><strong>关注点：</strong>在 25 个复杂任务和 9 个基准测试中，该方法成功帮 SmolVLA 和 $\pi_{0.5}$ 等具身大模型清理了数据坑。具身智能的“数据自进化”终于有了全自动闭环。</p>
+  <h3><a href="https://arxiv.org/abs/2612.06199">Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients</a></h3>
+  <p><strong>核心贡献：</strong>提出利用学习到的“世界模型梯度”来平滑灵巧手接触物体时的非连续物理碰撞，解决了传统强化学习算力消耗巨大的难题。</p>
+  <p><strong>值得关注：</strong>比传统 PPO 算法节省了 28 倍算力，微调速度提升 72 倍。它为高自由度灵巧手操控示范数据的低成本转化开辟了一条极具效能的新路。</p>
 </div>
 
 <div class="deep-read">
-  <h3><a href="https://arxiv.org/abs/2612.06312v1">WDDQ：不到 50 GPU 小时从零训练高性能 Minecraft 世界模型</a></h3>
-  <p><strong>核心贡献：</strong>针对自回归视频扩散世界模型训练极其昂贵的问题，研究团队提出了一套高效训练方案（高度压缩的隐空间 Autoencoder + 高保真因果扩散解码器）。无需蒸馏预训练视觉编码器，仅用不到 50 个 GPU 小时就从零训练出了超越现存开源方案的 Minecraft 世界模型。</p>
-  <p><strong>关注点：</strong>把世界模型的训练成本打到了学术界和中小团队可承受的范围内，对于交互式物理环境模拟和具身智能虚拟训练具有极高的实用价值。</p>
+  <h3><a href="https://arxiv.org/abs/2612.06289">SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning</a></h3>
+  <p><strong>核心贡献：</strong>揭示了机器人多任务后训练中，粗粒度移动与精细操控在不同噪声水平下的梯度冲突现象，并提出了 SuGA 动态对齐框架。</p>
+  <p><strong>值得关注：</strong>在不增加任何推理开销的前提下，成功在一个模型里兼顾了物理接触类精细动作与跨任务迁移能力，解决了多任务训练容易崩精度的痛点。</p>
 </div>
 
 <div class="section-title">📖 今日推荐博客</div>
 
 <div class="blog-pick">
-  <h3><a href="https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post-training-&amp;-open-models">My recent talks on the state of post-training &amp; open models</a></h3>
+  <h3><a href="https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post-training">My recent talks on the state of post-training & open models</a></h3>
   <span class="meta">Nathan Lambert (Interconnects) · 2026-11-30</span>
-  <p class="blog-why">后训练（Post-training / RLHF / Alignment）已经超越预训练，成为大模型性能拉开差距的主战场。Nathan Lambert 深入剖析了开源模型与闭源模型在后训练阶段的真实差距与瓶颈，干货满满，绝非套话。</p>
+  <p class="blog-why">Nathan Lambert 是 Allen AI (AI2) 的研究员，也是开源 AI 社区里对 RLHF、DPO 等 Post-training（后训练）技术理解最透彻的技术博主之一。这篇文章梳理了他对开源模型如何通过后训练追赶闭源顶尖模型的实战总结，拒绝套话，全是干货。</p>
   <ul>
-    <li>基座模型预训练逐渐同质化，决定模型逻辑推理和智能体属性的核心差异 90% 来自后训练阶段的强化学习与数据对齐。</li>
-    <li>开源模型在静态 Benchmark 上的追赶速度极快，但在长上下文调用、复杂 Harness 框架下的多步推理自愈能力上仍落后闭源顶级模型 1-2 个梯队。</li>
-    <li>高质量高质量合成数据（Synthetic Data）的生成配方正成为各家实验室最核心的机密，开源社区亟需构建去中心化的高质量数据反馈流。</li>
+    <li>后训练（Post-training）已经取代预训练，成为当下模型能力拉开差距的最核心战术突破口。</li>
+    <li>开源生态的优势在于后训练方法的快速组合与实验，但缺乏高质量偏好数据仍是最大的瓶颈。</li>
+    <li>推理模型（Reasoning Models）的强化学习探索，正将传统 Post-training 带入以搜索与自我校验为主的新阶段。</li>
   </ul>
-  <p class="blog-audience">适合：大模型研发人员、开源社区贡献者、AI 架构师 · 阅读时间：约 12 分钟</p>
+  <p class="blog-audience">适合：模型训练工程师、开源技术关注者、想深入了解后训练演进路线的人 · 阅读时间：约 15 分钟</p>
 </div>
 
 <div class="section-title">⭐ GitHub 高星新项目</div>
 
 <div class="repo">
-  <h3><a href="https://github.com/GoldenglowMeow/GGGateway">GoldenglowMeow/GGGateway</a></h3>
-  <span class="meta">⭐ 82 · Swift · 本地 API 网关 / 移动端部署</span>
-  <p><strong>是什么：</strong>这是一款专门针对移动端（iOS 与 Android）设计的 Google AI Studio 本地 API 网关工具。它可以帮助开发者在手机端无缝接驳、转换和路由 Google AI Studio 提供的底层模型接口，实现本地化的 API 请求中转与安全管理。</p>
-  <p><strong>为什么值得关注：</strong>随着 Gemini 等模型在移动端和边缘侧的普及，开发者急需轻量级的网关来解决跨平台调用的密钥安全与网络路由问题。该项目为移动端 AI 应用开发搭建了极其便捷的桥梁。</p>
+  <h3><a href="https://github.com/coytx/gora">coytx/gora</a></h3>
+  <span class="meta">⭐ 276 · TypeScript · AI 团队自动化 / 私有化部署</span>
+  <p><strong>是什么：</strong>想在私有服务器上跑一套完整 AI 团队的人会需要的工具。它把代码生成、文档撰写、任务调度等不同分工的 Agent 整合在一个 Web 应用中，支持全本地部署。</p>
+  <p><strong>为什么值得关注：</strong>适合注重数据隐私的企业或独立开发者。不想把敏感业务数据发给公有云 API，又想拥有一个能自动协作的“AI 小分队”，选这个就够了。</p>
 </div>
 
 <div class="repo">
-  <h3><a href="https://github.com/Onyxoacolander/ai-image-upscaler">Onyxoacolander/ai-image-upscaler</a></h3>
-  <span class="meta">⭐ 178 · C# / ONNX · 本地图像超分 / 桌面工具</span>
-  <p><strong>是什么：</strong>一款完全免费、支持 Windows 平台的本地 AI 图像放大桌面应用。基于 ONNX 运行时和本地超分模型，支持将普通照片无损放大 4 倍，全程无需上传云端，零隐私泄露风险，且无任何图片张数与尺寸限制。</p>
-  <p><strong>为什么值得关注：</strong>天下苦云端付费生图/放大工具久矣。纯本地运行、零门槛界面加上不限次数的配置，是设计师和普通用户电脑里不可多得的高频实用小工具。</p>
+  <h3><a href="https://github.com/agnogad/ohmyrust">agnogad/ohmyrust</a></h3>
+  <span class="meta">⭐ 47 · JavaScript · Rust 开发者 / AI Agent 工具链</span>
+  <p><strong>是什么：</strong>专为 AI 编程 Agent（如 Claude Code、Cursor）量身定制的 Rust 辅助 CLI 工具包。它整合了极速编译缓存、严格 Clippy Linting 以及 GPU 验证等功能。</p>
+  <p><strong>为什么值得关注：</strong>AI 智能体写 Rust 时经常因为编译报错和类型推导陷入无尽死循环，这个工具相当于给 Agent 配了个系统级导向仪，大幅提升写 Rust 代码的成功率。</p>
 </div>
 
 <div class="repo">
-  <h3><a href="https://github.com/nazribenla/jastxmarket">nazribenla/jastxmarket</a></h3>
-  <span class="meta">⭐ 174 · TypeScript · AI 量化交易 / 智能体架构</span>
-  <p><strong>是什么：</strong>由 NOKI 研究团队研发的原生 AI 量化交易系统。它将现代 AI 智能体决策层与高性能回测引擎（基于 NautilusTrader 和 ArcticDB）深度融合，构建了一个包含前端分析门户与自动化交易执行管线的完整交易平台。</p>
-  <p><strong>为什么值得关注：</strong>AI Agent 在金融量化领域的落地一直缺乏优质开源框架。该项目提供了一套从策略拟合、回测到实盘接入的标准范式，对量化交易爱好者和智能体开发者极具参考价值。</p>
+  <h3><a href="https://github.com/mogons/post-quantum-cryptography-rs">mogons/post-quantum-cryptography-rs</a></h3>
+  <span class="meta">⭐ 133 · Rust · 后量子加密 / 安全防御</span>
+  <p><strong>是什么：</strong>基于 Rust 构建的抗量子密码学封装库，提供开箱即用、不易误用的安全 API，参数直接对齐后量子安全标准。</p>
+  <p><strong>为什么值得关注：</strong>随着大模型破译传统加密算法的风险升高，开发前瞻性安全软件需要这种现成的后量子安全基础设施。</p>
 </div>
 
-<div class="closing"><strong>今日信号：</strong>算力与合规正在形成双重挤压，模型竞争已全面从“盲目堆参数”转向“极致工程降本”与“自主安全防御”。</div></div>
+<div class="repo">
+  <h3><a href="https://github.com/matheusmongarde/pulse">matheusmongarde/pulse</a></h3>
+  <span class="meta">⭐ 96 · TypeScript · 垂直行业 SaaS / 开源诊所系统</span>
+  <p><strong>是什么：</strong>一款集成了 AI 功能的开源诊所管理系统，包含预约挂号、3D 病历展示、财务 CRM 以及基于 AI 的 WhatsApp 自动客服。</p>
+  <p><strong>为什么值得关注：</strong>展现了 AI Agent 如何真正下沉到垂直行业（医疗诊所）的具体业务流中，适合想看开源 AI + 垂直 SaaS 落地范式的开发者参考。</p>
+</div>
+
+<div class="closing"><strong>今日信号：</strong>AI Agent 的竞争已从 Prompt 技巧转向“OS 与安全隔离”等硬核基础设施，底层拦截与物理权限管控决定了商业落地的生死。</div></div>
   <div class="footer">AI Daily Digest · Gemini + GitHub Actions · 每天早上自动发送</div>
 </div>
 </body></html>
