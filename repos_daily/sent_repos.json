@@ -1,15 +1,5 @@
 {
   "repos": {
-    "storytold/craft-anything": "2026-11-17",
-    "meta/astryx": "2026-11-17",
-    "cloudflare/security-audit-skill": "2026-11-17",
-    "deepseek-ai/dsh-superagent-prototype": "2026-11-17",
-    "obra/superpowers": "2026-11-17",
-    "dream-num/univer": "2026-11-17",
-    "pingdotgg/t3code": "2026-11-17",
-    "pengchujin/aerial-tv": "2026-11-17",
-    "anhao/ai-pose-gallery-zh": "2026-11-17",
-    "routinemiku/apkstart": "2026-11-17",
     "ccch1mneyyy/dsh-go": "2026-11-18",
     "krisgfx9/wireless-device-battery-monitor": "2026-11-18",
     "ag-ui-protocol/ag-ui": "2026-11-18",
@@ -241,11 +231,16 @@
     "xikhar/papercraft": "2026-12-17",
     "ladybirdbrowser/ladybird": "2026-12-17",
     "clipy-recorder/clipy": "2026-12-17",
-    "kkkkhazix/khazix-skills": "2026-12-17"
+    "kkkkhazix/khazix-skills": "2026-12-17",
+    "azakhary/humanoit": "2026-12-18",
+    "sirillm/siri-llm": "2026-12-18",
+    "danieldaeschle/rusty-teams": "2026-12-18",
+    "nexu-io/opentv": "2026-12-18",
+    "gofiber/fiber": "2026-12-18",
+    "aquasecurity/trivy": "2026-12-18",
+    "cayden970207/nb3-pixel-character-craft": "2026-12-18"
   },
   "videos": {
-    "BV1ndnu6EE5g": "2026-11-17",
-    "BV1PVxg6vE3J": "2026-11-17",
     "BV1w6p46gEAC": "2026-11-18",
     "BV1s8sU65EC5": "2026-11-19",
     "BV1npsQ61ERq": "2026-11-19",
@@ -261,6 +256,7 @@
     "BV1UnCazcEYF": "2026-12-09",
     "BV1Hzst62EJQ": "2026-12-09",
     "BV1VpyczpEru": "2026-12-12",
-    "BV18GyPzdEiH": "2026-12-12"
+    "BV18GyPzdEiH": "2026-12-12",
+    "BV1hamdz1EEQ": "2026-12-18"
   }
 }
