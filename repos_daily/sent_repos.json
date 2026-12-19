@@ -1,15 +1,5 @@
 {
   "repos": {
-    "ccch1mneyyy/dsh-go": "2026-11-18",
-    "krisgfx9/wireless-device-battery-monitor": "2026-11-18",
-    "ag-ui-protocol/ag-ui": "2026-11-18",
-    "pbakaus/impeccable": "2026-11-18",
-    "googlechrome/modern-web-guidance-src": "2026-11-18",
-    "heydamir/unslop": "2026-11-18",
-    "deepseek-ai/chat-demo": "2026-11-18",
-    "521xueweihan/hellogithub": "2026-11-18",
-    "ruanyf/weekly": "2026-11-18",
-    "zhulinsen/daily_stock_analysis": "2026-11-18",
     "erkamyaman/rust-anything": "2026-11-19",
     "google-research/paper-orchestra": "2026-11-19",
     "nutlope/hallmark": "2026-11-19",
@@ -238,10 +228,16 @@
     "nexu-io/opentv": "2026-12-18",
     "gofiber/fiber": "2026-12-18",
     "aquasecurity/trivy": "2026-12-18",
-    "cayden970207/nb3-pixel-character-craft": "2026-12-18"
+    "cayden970207/nb3-pixel-character-craft": "2026-12-18",
+    "anthropics/rattle": "2026-12-19",
+    "ray-lea/argus": "2026-12-19",
+    "pingdotgg/t3code": "2026-12-19",
+    "jonathanmuller/nomodem": "2026-12-19",
+    "commaai/openpilot": "2026-12-19",
+    "google-gemini/gemini-skills": "2026-12-19",
+    "obra/superpowers": "2026-12-19"
   },
   "videos": {
-    "BV1w6p46gEAC": "2026-11-18",
     "BV1s8sU65EC5": "2026-11-19",
     "BV1npsQ61ERq": "2026-11-19",
     "BV1ynWm6qEbk": "2026-11-22",
@@ -257,6 +253,7 @@
     "BV1Hzst62EJQ": "2026-12-09",
     "BV1VpyczpEru": "2026-12-12",
     "BV18GyPzdEiH": "2026-12-12",
-    "BV1hamdz1EEQ": "2026-12-18"
+    "BV1hamdz1EEQ": "2026-12-18",
+    "BV1WiUvzLE1o": "2026-12-19"
   }
 }
