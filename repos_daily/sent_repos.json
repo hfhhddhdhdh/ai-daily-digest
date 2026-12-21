@@ -1,15 +1,5 @@
 {
   "repos": {
-    "elementalsouls/claude-bughunter": "2026-11-20",
-    "gylive/google-ultra": "2026-11-20",
-    "milind-soni/openmausbot": "2026-11-20",
-    "sherlock-project/sherlock": "2026-11-20",
-    "minireel/hghub": "2026-11-20",
-    "janestreet/agent_skills": "2026-11-20",
-    "alibaba/open-code-review": "2026-11-20",
-    "zhouxiaoka/autoclip": "2026-11-20",
-    "xiaoyouchr/ghost-downloader-3": "2026-11-20",
-    "jingyaogong/minimind": "2026-11-20",
     "firecrawl/firecrawl": "2026-11-21",
     "hkuds/deeptutor": "2026-11-21",
     "anefzaoui/misterdownloadmanager": "2026-11-21",
@@ -235,7 +225,14 @@
     "fastrepl/anarlog": "2026-12-20",
     "521xueweihan/hellogithub": "2026-12-20",
     "ruanyf/weekly": "2026-12-20",
-    "immich-app/immich": "2026-12-20"
+    "immich-app/immich": "2026-12-20",
+    "chipbeeregister/lossless-scaling-2026": "2026-12-21",
+    "google/gnm": "2026-12-21",
+    "khanhduytran0/3ufpsync": "2026-12-21",
+    "mvanhorn/last30days-skill": "2026-12-21",
+    "debpalash/voicestudio": "2026-12-21",
+    "sickn33/agentic-awesome-skills": "2026-12-21",
+    "tielixir/blender-anything": "2026-12-21"
   },
   "videos": {
     "BV1ynWm6qEbk": "2026-11-22",
