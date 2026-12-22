@@ -1,13 +1,5 @@
 {
   "repos": {
-    "firecrawl/firecrawl": "2026-11-21",
-    "hkuds/deeptutor": "2026-11-21",
-    "anefzaoui/misterdownloadmanager": "2026-11-21",
-    "bookwjitchieni1986/blender-ai-mcp-addon": "2026-11-21",
-    "thedotmack/claude-mem": "2026-11-21",
-    "hkuds/cli-anything": "2026-11-21",
-    "anthropics/skills": "2026-11-21",
-    "cathrynlavery/diagram-design": "2026-11-21",
     "itsnotrexed/leonida": "2026-11-22",
     "iamajmeena/neonclipping": "2026-11-22",
     "juneyaooo/rea-video": "2026-11-22",
@@ -232,7 +224,17 @@
     "mvanhorn/last30days-skill": "2026-12-21",
     "debpalash/voicestudio": "2026-12-21",
     "sickn33/agentic-awesome-skills": "2026-12-21",
-    "tielixir/blender-anything": "2026-12-21"
+    "tielixir/blender-anything": "2026-12-21",
+    "elementalsouls/claude-bughunter": "2026-12-22",
+    "openhackai/openhack": "2026-12-22",
+    "guangyiding/oppo-pad-mini-macos-release": "2026-12-22",
+    "sudhendra/pretrain-index": "2026-12-22",
+    "julianpatrick73/anime-ai-image-video-generator": "2026-12-22",
+    "nvidia/garak": "2026-12-22",
+    "affaan-m/ecc": "2026-12-22",
+    "erlansandi76/ai-futa-manhwa-generator": "2026-12-22",
+    "zhulinsen/daily_stock_analysis": "2026-12-22",
+    "arkanapatrick/ai-waifu-generator": "2026-12-22"
   },
   "videos": {
     "BV1ynWm6qEbk": "2026-11-22",
