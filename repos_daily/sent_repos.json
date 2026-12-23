@@ -1,12 +1,5 @@
 {
   "repos": {
-    "itsnotrexed/leonida": "2026-11-22",
-    "iamajmeena/neonclipping": "2026-11-22",
-    "juneyaooo/rea-video": "2026-11-22",
-    "mjmirza/app-store-compliance": "2026-11-22",
-    "kajisho5/ffmpeg-skill": "2026-11-22",
-    "backnotprop/plannotator": "2026-11-22",
-    "zortos293/lichii": "2026-11-22",
     "el4cteo/fast-anything": "2026-11-23",
     "omonkeyz/xbox-emulator": "2026-11-23",
     "r0y00/xbox2windows": "2026-11-23",
@@ -234,10 +227,17 @@
     "affaan-m/ecc": "2026-12-22",
     "erlansandi76/ai-futa-manhwa-generator": "2026-12-22",
     "zhulinsen/daily_stock_analysis": "2026-12-22",
-    "arkanapatrick/ai-waifu-generator": "2026-12-22"
+    "arkanapatrick/ai-waifu-generator": "2026-12-22",
+    "nvidia/noca": "2026-12-23",
+    "21ar/open-ui": "2026-12-23",
+    "heygen-com/hyperframes": "2026-12-23",
+    "mengto/skills": "2026-12-23",
+    "hkuds/vibe-trading": "2026-12-23",
+    "ritonchain/opentick": "2026-12-23",
+    "hkuds/cli-anything": "2026-12-23",
+    "hacksider/deep-live-cam": "2026-12-23"
   },
   "videos": {
-    "BV1ynWm6qEbk": "2026-11-22",
     "BV1pz1tzJE2p": "2026-11-28",
     "BV18g1MzqESr": "2026-11-29",
     "BV1Ui1uzBELM": "2026-12-01",
