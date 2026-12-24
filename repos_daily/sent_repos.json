@@ -1,12 +1,5 @@
 {
   "repos": {
-    "el4cteo/fast-anything": "2026-11-23",
-    "omonkeyz/xbox-emulator": "2026-11-23",
-    "r0y00/xbox2windows": "2026-11-23",
-    "wangzan101/mika": "2026-11-23",
-    "agricidaniel/claude-seo": "2026-11-23",
-    "toeverything/affine": "2026-11-23",
-    "tradermonty/claude-trading-skills": "2026-11-23",
     "marvisak/victory": "2026-11-24",
     "ivall/xcl": "2026-11-24",
     "afk-surf/xnulinux": "2026-11-24",
@@ -235,7 +228,14 @@
     "hkuds/vibe-trading": "2026-12-23",
     "ritonchain/opentick": "2026-12-23",
     "hkuds/cli-anything": "2026-12-23",
-    "hacksider/deep-live-cam": "2026-12-23"
+    "hacksider/deep-live-cam": "2026-12-23",
+    "nextlevelbuilder/ui-ux-pro-max-skill": "2026-12-24",
+    "kalil0321/reverse-api-engineer": "2026-12-24",
+    "pyckamil/skyfall": "2026-12-24",
+    "ruvnet/ruview": "2026-12-24",
+    "anthropics/skills": "2026-12-24",
+    "earendil-works/pi": "2026-12-24",
+    "whstudio123/chipcell": "2026-12-24"
   },
   "videos": {
     "BV1pz1tzJE2p": "2026-11-28",
