@@ -1,15 +1,5 @@
 {
   "repos": {
-    "xcl-dev/xcl": "2026-11-25",
-    "ebony-vinyl/dsh-our-free-model": "2026-11-25",
-    "fxceless/victory-fork": "2026-11-25",
-    "ubiquitarianism/leonida": "2026-11-25",
-    "hut-hzf/ung220z-tool": "2026-11-25",
-    "indigo-0167/universal-game-mod-manager": "2026-11-25",
-    "ersinkoc/phonebox": "2026-11-25",
-    "zero5122/offline-file-converter-windows": "2026-11-25",
-    "kai415-debug/ffmpeg-video-audio-converter": "2026-11-25",
-    "umbra9179/clipboard-history-manager-windows": "2026-11-25",
     "belobug/victory-belobug-amd": "2026-11-26",
     "crhywun/g1-acq": "2026-11-26",
     "avaneesh-inamdar/stream-tube-desktop": "2026-11-26",
@@ -234,7 +224,14 @@
     "anomalyco/rune": "2026-12-25",
     "google-gemini/demolab": "2026-12-25",
     "xingrui7878-crypto/lokospace-ai-desktop": "2026-12-25",
-    "khang99kl/ai-pentest": "2026-12-25"
+    "khang99kl/ai-pentest": "2026-12-25",
+    "ccch1mneyyy/dsh-go": "2026-12-26",
+    "fursonek/smooth": "2026-12-26",
+    "adaptyteam/paywall-expert": "2026-12-26",
+    "future-agi/omega": "2026-12-26",
+    "doorlessai/explainer-video": "2026-12-26",
+    "alibaba/open-code-review": "2026-12-26",
+    "deepseek-ai/3fs": "2026-12-26"
   },
   "videos": {
     "BV1pz1tzJE2p": "2026-11-28",
