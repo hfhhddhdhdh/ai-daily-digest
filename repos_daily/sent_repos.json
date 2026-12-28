@@ -1,12 +1,5 @@
 {
   "repos": {
-    "alesha-pro/llm.asm": "2026-11-27",
-    "nexu-io/opengame": "2026-11-27",
-    "reukix/reloc": "2026-11-27",
-    "vercel-labs/agent-browser": "2026-11-27",
-    "qianyiai/kurocat": "2026-11-27",
-    "valentderah/totk-pc-recomp": "2026-11-27",
-    "simplexai-labs/linger": "2026-11-27",
     "trustno1-coder/victory-nvidia": "2026-11-28",
     "projectleonida/mandy": "2026-11-28",
     "pixel679-cmyk/windows-titlebar-blur-customizer": "2026-11-28",
@@ -232,7 +225,16 @@
     "rxinnotrstar/rxinns-video-museum": "2026-12-27",
     "future-agi/future-agi": "2026-12-27",
     "jualatikah/rob": "2026-12-27",
-    "zhouxiaoka/autoclip": "2026-12-27"
+    "zhouxiaoka/autoclip": "2026-12-27",
+    "panniantong/agent-reach": "2026-12-28",
+    "heyputer/everything": "2026-12-28",
+    "user-fpj/-nsfw-ai-image-video-generator": "2026-12-28",
+    "opendatalab/mineru": "2026-12-28",
+    "rysana-os/ftlc": "2026-12-28",
+    "0x0funky/agent-sprite-forge": "2026-12-28",
+    "thornminister31/lossless-scaling-desktop": "2026-12-28",
+    "wan-video/wan2.2": "2026-12-28",
+    "liteloadercc/liteloadercc": "2026-12-28"
   },
   "videos": {
     "BV1pz1tzJE2p": "2026-11-28",
