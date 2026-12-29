@@ -1,13 +1,5 @@
 {
   "repos": {
-    "trustno1-coder/victory-nvidia": "2026-11-28",
-    "projectleonida/mandy": "2026-11-28",
-    "pixel679-cmyk/windows-titlebar-blur-customizer": "2026-11-28",
-    "zigzagboi1/scarlettport": "2026-11-28",
-    "lsernau/grh-lean": "2026-11-28",
-    "basil0879/steam-game-idler": "2026-11-28",
-    "umbradev315/ffmpeg-video-audio-converter": "2026-11-28",
-    "nebula4207/av1-video-encoder-gui": "2026-11-28",
     "leaf82770/windows-mica-backdrop-customizer": "2026-11-29",
     "quartzdev666/windows-pdf-editor": "2026-11-29",
     "codelab781/windows-clipboard-sync-manager": "2026-11-29",
@@ -234,10 +226,16 @@
     "0x0funky/agent-sprite-forge": "2026-12-28",
     "thornminister31/lossless-scaling-desktop": "2026-12-28",
     "wan-video/wan2.2": "2026-12-28",
-    "liteloadercc/liteloadercc": "2026-12-28"
+    "liteloadercc/liteloadercc": "2026-12-28",
+    "sergebulaev/linkedin-skills": "2026-12-29",
+    "everettjf/pocketnt": "2026-12-29",
+    "thisnick/agent-wechat": "2026-12-29",
+    "canaone-ca/canada-one": "2026-12-29",
+    "nvidia/warp": "2026-12-29",
+    "google/or-tools": "2026-12-29",
+    "brocketdesign/cat-cursor": "2026-12-29"
   },
   "videos": {
-    "BV1pz1tzJE2p": "2026-11-28",
     "BV18g1MzqESr": "2026-11-29",
     "BV1Ui1uzBELM": "2026-12-01",
     "BV1ma1zzXEia": "2026-12-02",
