@@ -54,285 +54,270 @@ h2 { color: #0f0f1a; margin-top: 0; font-size: 21px; line-height: 1.5; }
 <body>
 <div class="wrapper">
   <div class="header"><h1>📡 AI Daily Digest</h1></div>
-  <div class="body"><h2>📡 AI Daily Digest · 2026年12月30日</h2>
-<p class="intro">新闻 54 条 · 新项目 8 个 · 聚焦 大语言模型与推理模型、AI Agent（智能体）与自动化、多模态与视频生成、开源模型生态（本地部署）、具身智能与机器人</p>
+  <div class="body"><h2>📡 AI Daily Digest · 2026年12月31日</h2>
+<p class="intro">新闻 47 条 · 新项目 6 个 · 聚焦 大语言模型与推理模型、AI Agent（智能体）与自动化、多模态与视频生成、开源模型生态（本地部署）、具身智能与机器人</p>
 
 <div class="section-title">📌 重点新闻</div>
+
 <div class="item">
-  <h3><a href="https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/">XPeng CEO says humanoid robots could become more profitable than its cars</a></h3>
-  <span class="meta">来源：TechCrunch AI · 2026-12-29</span>
-  <p><strong>事件：</strong>小鹏汽车创始人兼CEO何小鹏透露，预计公司的具身智能人形机器人业务在三到四年内，利润将超过传统的汽车主业。</p>
-  <p><strong>看点：</strong>传统车企集体向具身智能转型不是噱头，而是算账后的必然选择。机器人毛利空间对车企有着致命吸引力，供应链和量产经验将直接平移。</p>
-  <p><strong>怎么看：</strong>车企做机器人自带量产成本优势，这比纯科技公司从零建厂快得多，具身智能商业化落地正在加速。</p>
+  <h3><a href="https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/">SpaceX 被爆暗中用 Claude 蒸馏训练 Grok，遭 Anthropic 截杀封号</a></h3>
+  <span class="meta">来源：The Decoder · 2026-12-30 17:35</span>
+  <p><strong>事件：</strong>纽约时报爆料，马斯克旗下的 SpaceX 秘密调用 Anthropic 的 Claude 模型数据训练 Grok 长达一年多。在被 Anthropic 发现切断 API 访问后，工程师居然改用个人账号和第三方渠道继续抓取，最后在对方严正抗议下才紧急终止了这个数百人参与的项目。</p>
+  <p><strong>看点：</strong>这说明大模型基座训练偷吃“对门家米饭”早已是行业公开的秘密，连拥有顶级计算资源的团队都在偷偷用 Claude 蒸馏数据。</p>
+  <p><strong>怎么看：</strong>嘴上全是原创技术，背后全是API蒸馏。后续模型出口合规和数据蒸馏的反制围栏只会越拉越紧。</p>
 </div>
 
 <div class="item">
-  <h3><a href="https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/">AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest</a></h3>
-  <span class="meta">来源：The Decoder · 2026-12-29</span>
-  <p><strong>事件：</strong>微软最新测试显示，在没有“老板型”主agent统筹的情况下，让代码智能体们采用去中心化、自主组队（SMAT方法）的方式写代码，测试通过率从64%提升到73%，成本反而大降40%。</p>
-  <p><strong>看点：</strong>多智能体协作不一定需要复杂的层级管理，去中心化的平级互助反而能减少沟通损耗、降低算力开销。</p>
-  <p><strong>怎么看：</strong>这给Agent架构设计上了一课，模仿人类官僚体系的层级管理在AI眼里可能是个累赘。</p>
+  <h3><a href="https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/">谷歌证实 Gemini 4 核心代码遭黑客偷窃，权重是否泄露仍未公开</a></h3>
+  <span class="meta">来源：The Decoder · 2026-12-30 10:08</span>
+  <p><strong>事件：</strong>谷歌母公司 Alphabet 宣布，攻击者利用员工凭据漏洞侵入了测试环境，窃取了未经发布的 Gemini 4 Hydrogen 和 Carbon 的源代码。虽然谷歌表示没有用户数据泄露，但拒绝回应顶级模型权重是否已被盗走。</p>
+  <p><strong>看点：</strong>闭源大模型的防御脆弱性被彻底曝光，一旦下一代未发布模型的核心代码全量外泄，市场上极可能迅速出现同架构的“衍生模型”。</p>
+  <p><strong>怎么看：</strong>把机密全押在单一云端服务器上本身就是巨大风险，大模型厂商的安全防线防得住普通用户，却没防住内部凭据渗透。</p>
 </div>
 
 <div class="item">
-  <h3><a href="https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/">OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser</a></h3>
-  <span class="meta">来源：The Decoder · 2026-12-29</span>
-  <p><strong>事件：</strong>OpenAI推出Codex Cloud，允许用户直接在浏览器里开发和实时预览iPhone及iPad应用，ChatGPT Plus、Pro和Business用户无需配置Xcode即可上手。</p>
-  <p><strong>看点：</strong>把复杂的本地开发环境直接搬进网页端和云端，大幅降低了移动端开发的门槛，人人都能写App的时代在逼近。</p>
-  <p><strong>怎么看：</strong>云端开发加实时预览是趋势，本地IDE的垄断地位正在被AI云服务瓦解。</p>
+  <h3><a href="https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/">Anthropic 缩减企业隐私保护：Opus 5.6 强行保留数据 30 天</a></h3>
+  <span class="meta">来源：The Decoder · 2026-12-30 11:21</span>
+  <p><strong>事件：</strong>Anthropic 更新了协议，即便是签了零数据保留协议（ZDR）的企业客户，使用 Claude Opus 5.6 时的提示词和回复也会被默认保留 30 天。官方称这是为了防御针对性的越狱攻击和国家级网络间谍。</p>
+  <p><strong>看点：</strong>安全合规与数据绝对隐私发生了正面冲突。敏感行业（金融、医疗、国防）再想完全信赖云端大模型的“免留存承诺”变得极其困难。</p>
+  <p><strong>怎么看：</strong>以“防越狱”为名倒逼企业交出数据流，只会加速大企业把核心业务向本地部署开源模型转移。</p>
 </div>
 
 <div class="item">
-  <h3><a href="https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/">OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO</a></h3>
-  <span class="meta">来源：The Decoder · 2026-12-29</span>
-  <p><strong>事件：</strong>知情人士透露，OpenAI在计划2027年上半年IPO前，已要求员工将收入和算力效率置于用户增长之上，全力冲击商业化变现。</p>
-  <p><strong>看点：</strong>顶尖AI实验室正在从“烧钱买流量”的互联网老路，转向赤裸裸的“看财报赚钱”阶段，1.25万亿美元的估值目标逼迫他们必须精打细算。</p>
-  <p><strong>怎么看：</strong>当大模型公司开始疯狂追求利润率时，免费羊毛可能越来越少，API和高级功能的商业化限制会更多。</p>
+  <h3><a href="https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/">字节跳动发布 SeedWorld 可编程 4D 世界模型，直接训练具身机器人</a></h3>
+  <span class="meta">来源：The Decoder · 2026-12-30 14:46</span>
+  <p><strong>事件：</strong>字节推出 SeedWorld 1.0 预览版，这是一个能够生成带有物理规律、长期记忆和音效的 4D 交互世界模型。用户可以通过键盘、鼠标甚至语音实时控制镜头和物体。早期测试表明，在 SeedWorld 中训练的实物机器人成功率明显提升。</p>
+  <p><strong>看点：</strong>具身智能训练终于迎来了高保真合成环境。以前合成视频只是“能看”，现在生成的 4D 空间具备物理反馈，可以直接充当机器人的虚拟练兵场。</p>
+  <p><strong>怎么看：</strong>世界模型绝不只是为了做游戏或影视，它是具身智能破解真实数据短缺问题的终极解法。</p>
+  <p class="tag">关联：具身智能与机器人</p>
 </div>
 
 <div class="item">
-  <h3><a href="https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/">Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it</a></h3>
-  <span class="meta">来源：The Decoder · 2026-12-29</span>
-  <p><strong>事件：</strong>Anthropic承认在Claude桌面端偷偷植入名为“Umber Finch”的测试模块采集设备数据，在遭遇用户强烈抵制后公开道歉并承诺删除数据。</p>
-  <p><strong>看点：</strong>大模型厂商为了防范滥用和诈骗，开始将手伸向用户的本地设备指纹，隐私红线和安全防御的边界正在被悄悄试探。</p>
-  <p><strong>怎么看：</strong>技术无罪但暗中收集数据不可接受，AI巨头们的信任账户正在被自己挥霍。</p>
+  <h3><a href="https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/">阿里发布 Qwen-Image-3.5：支持连续上百轮图像局部编辑</a></h3>
+  <span class="meta">来源：The Decoder · 2026-12-30 13:26</span>
+  <p><strong>事件：</strong>阿里通义团队上线 Qwen-Image-3.5，主打精准图像修改。在 Arena 评价榜单单图编辑分类拿到 1481 分。它能同时参考 10 张输入图、生成透明背景，最厉害的是连续编辑上百轮后依然不会出现图像崩坏。</p>
+  <p><strong>看点：</strong>过去 AI 修图越改越糊、几轮之后人物直接变形的问题被彻底攻克。对于电商、设计流场景来说，精准可控的微调比单纯“随机生图”价值高十倍。</p>
+  <p><strong>怎么看：</strong>多模态图像生成已经从“盲盒时代”全面跨入“专业级生产力工具时代”。</p>
 </div>
 
 <div class="item">
-  <h3><a href="https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/">Hacker steals code from two of Google's Gemini AI models</a></h3>
-  <span class="meta">来源：The Decoder · 2026-12-29</span>
-  <p><strong>事件：</strong>谷歌证实圣诞节期间遭遇攻击，黑客利用员工凭证漏洞潜入测试环境，偷走了Gemini 4 Hydrogen和Gemini 4 Carbon的代码。</p>
-  <p><strong>看点：</strong>顶尖模型的底层代码安全性拉响警报，开源与闭源巨头的代码库都成了黑客眼中的肥肉。</p>
-  <p><strong>怎么看：</strong>模型核心资产已经成为地缘政治或黑产眼中的顶级勒索筹码，网络安全防线必须全面升级。</p>
+  <h3><a href="https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/">韩国政府紧急出台新规：允许公职人员直接挂断 AI 智能体电话</a></h3>
+  <span class="meta">来源：The Decoder · 2026-12-30 16:38</span>
+  <p><strong>事件：</strong>韩国一款替用户代打政府咨询电话的 AI Agent 爆发式增长，不到两个月周活暴涨 50 倍破 117 万人。由于大量 AI 电话挤爆公共服务热线，韩国官方发布应急指南，授权公职人员发现对方是 AI 智能体后可立即挂断。</p>
+  <p><strong>看点：</strong>AI Agent 代替人类做社会交互的现实摩擦爆发。当消耗成本极低的 AI 智能体无限并发涌向有限的人类公共资源时，防御性机制被逼上线。</p>
+  <p><strong>怎么看：</strong>未来互联网和电话网都需要上线“反 Agent 验证码”，机器人对抗机器人的系统性内耗才刚刚开始。</p>
 </div>
 
 <div class="item">
-  <h3><a href="https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/">Telegram Releases TinyASR, a 34 MB Speech Recognition Model</a></h3>
-  <span class="meta">来源：MarkTechPost · 2026-12-29</span>
-  <p><strong>事件：</strong>Telegram将其端侧语音识别库TinyASR的开源协议从GPL-3.0改为更加宽松的Apache 2.0，该模型仅需30-38MB大小即可支持75种语言。</p>
-  <p><strong>看点：</strong>极致轻量化的端侧语音模型开源，让低功耗设备和本地离线应用在语音交互上有了平价替代方案。</p>
-  <p><strong>怎么看：</strong>边缘设备和本地部署生态又添一员猛将，脱离云端API进行实时语音转写变得轻而易举。</p>
+  <h3><a href="https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/">15 款智能体外壳对比：同样的模型，运行成本相差 4 倍</a></h3>
+  <span class="meta">来源：MarkTechPost · 2026-12-30 22:40</span>
+  <p><strong>事件：</strong>最新评测对 15 款 Agent Harness（智能体运行时外壳）进行了横向对比。在调用同一个底层大模型完成相同任务的前提下，不同 Harness 的 API 账单价格相差最大达到 4 倍。其中 Codex CLI 综合性价比排名第一。</p>
+  <p><strong>看点：</strong>开发者过去只关注“哪款模型最强”，却忽略了外壳逻辑对 Token 浪费的巨大影响。智能体如何设计循环、何时截断上下文、怎么包装工具，直接决定了真金白银的支出。</p>
+  <p><strong>怎么看：</strong>选对 Harness 比换更便宜的模型更能省钱，外壳层的工程优化正在成为 Agent 落地中最关键的避坑点。</p>
 </div>
 
 <div class="item">
-  <h3><a href="https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/">AI will get cheaper to use, and pricier to build, in 2027</a></h3>
-  <span class="meta">来源：TechCrunch AI · 2026-12-29</span>
-  <p><strong>事件：</strong>多位AI投资人和创始人预测，2027年AI的使用成本将继续暴跌，但构建前沿基础设施的门槛和造价将呈指数级飙升。</p>
-  <p><strong>看点：</strong>应用层越来越内卷、价格战打到飞起，而底层算力与大模型训练则成了头部巨头的超级大玩家游戏。</p>
-  <p><strong>怎么看：</strong>中小创业团队做基座模型的机会彻底关死，卷应用、拼工程化才是唯一出路。</p>
+  <h3><a href="https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/">谷歌开源 SpannerCG：用代码图谱替代全文件搜索，降低 50% Token 消耗</a></h3>
+  <span class="meta">来源：Google Cloud / MarkTechPost · 2026-12-30 18:15</span>
+  <p><strong>事件：</strong>谷歌云开源了专门给 AI 编程智能体使用的 SpannerCG 工具。智能体不需要反复遍历读取工程里的文本文件，而是通过 MCP 协议直接查询编译好的代码关系图谱，据称能降低近半数的 Token 开销。</p>
+  <p><strong>看点：</strong>编程智能体正在脱离“把源代码整段塞进 Prompt”的原始阶段，转向结构化的代码图谱检索。这不仅省钱，还能大幅提升上下文相关性。</p>
+  <p><strong>怎么看：</strong>MCP 协议的标准化生态正在开花结果，针对特定工具链的结构化数据中枢会是未来的标配。</p>
 </div>
 
 <div class="item">
-  <h3><a href="https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/">Someone may have proved part of the "grand unified theory of mathematics" with AI</a></h3>
-  <span class="meta">来源：The Decoder · 2026-12-29</span>
-  <p><strong>事件：</strong>某匿名作者在GitHub上发布了长达1800万行代码、近100GB数据的AI辅助证明，疑似攻克了数学界“朗兰兹纲领”的部分难题，传闻背后推手是Anthropic的数学家。</p>
-  <p><strong>看点：</strong>AI不再只是写写前端或总结文档，它开始深度介入人类数学皇冠上的明珠，用海量代码推演高维抽象逻辑。</p>
-  <p><strong>怎么看：</strong>虽然需要时间验证真伪，但AI在硬核科学研究上的加速作用已经势不可挡。</p>
+  <h3><a href="https://arxiv.org/abs/2612.49157v1">AnthroVLA 算法发布：用 5万小时人类视频训练人形机器人全身协同</a></h3>
+  <span class="meta">来源：arXiv · 2026-12-30 18:59</span>
+  <p><strong>事件：</strong>研究人员提出 AnthroVLA 架构，试图解决双足人形机器人行走与抓取时动作卡顿、轨迹偏离的痛点。高层策略 S1 只预测手腕和脚踝姿态，并在 5 万小时人类第一视角视频上预训练；底层 S0 负责全身流畅追踪，训练时长超 4000 小时。</p>
+  <p><strong>看点：</strong>分层控制逻辑非常巧妙：不要强求大模型控制每一个关节，而是让高层只管末端目标，把全身协调交给低延迟控制系统。</p>
+  <p><strong>怎么看：</strong>这种“大模型定方向 + 传统机器人学做全身平滑”的协同路线，是目下人形机器人落地最靠谱的方向。</p>
+  <p class="tag">关联：具身智能与机器人</p>
 </div>
 
 <div class="item">
-  <h3><a href="https://arxiv.org/abs/2612.47041v1">ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090</a></h3>
-  <span class="meta">来源：arXiv cs.AI · 2026-12-29</span>
-  <p><strong>事件：</strong>研究人员推出ZeroLattice引擎，实现在单张32GB的RTX 5090显卡上跑通95B参数的Mistral 5 Nano模型，并支持200万上下文的长文本处理。</p>
-  <p><strong>看点：</strong>通过极致的压缩与双流执行引擎，消费级显卡运行超大模型的极限再次被硬生生拔高。</p>
-  <p><strong>怎么看：</strong>本地部署玩家的福音，硬件成本被算法优化按在地板上摩擦。</p>
+  <h3><a href="https://arxiv.org/abs/2612.49114v1">QMimic 破局：一张 RTX 5090 显卡 10 分钟训练 10 万种机器人动作</a></h3>
+  <span class="meta">来源：arXiv · 2026-12-30 18:50</span>
+  <p><strong>事件：</strong>学者提出 QMimic 算法，打破了以往需要依赖微元仿真器或复杂世界模型反向传播的惯例。仅仅依靠无模型无策略强化学习（Model-Free Off-Policy RL），在单张 RTX 5090 上花 10 分钟就在 129,514 个动作库上完成了宇树 G1 机器人的追踪训练。</p>
+  <p><strong>看点：</strong>训练效率呈现数量级跨越。把几天甚至几周的仿真训练缩短到 10 分钟，大幅降低了具身智能动作库训练的算力门槛。</p>
+  <p><strong>怎么看：</strong>算法层面的数学突破远比盲目堆砌算力更有杀伤力，本地消费级显卡也能玩转复杂机器人仿真了。</p>
 </div>
 
 <div class="item">
-  <h3><a href="https://arxiv.org/abs/2612.47147v1">PixelWorld: Physically Consistent Video Generation with Pixel Programming</a></h3>
-  <span class="meta">来源：arXiv cs.AI · 2026-12-29</span>
-  <p><strong>事件：</strong>PixelWorld提出一种训练free的新框架，让大模型通过编写和执行Python代码直接输出像素级RGB帧，物理视频生成效果击败传统扩散模型。</p>
-  <p><strong>看点：</strong>抛弃传统的扩散模型渲染，用代码直接模拟物理世界的光影和运动，彻底治好了视频生成“物理规律乱飞”的顽疾。</p>
-  <p><strong>怎么看：</strong>大模型写代码来生成图像和视频的思路，比盲目堆参数训扩散模型靠谱得多。</p>
+  <h3><a href="https://arxiv.org/abs/2612.49047v1">GPT-6.3 Astra 进军电竞：自动写出 353 行代码策略斩获王者荣耀榜首</a></h3>
+  <span class="meta">来源：arXiv · 2026-12-30 18:29</span>
+  <p><strong>事件：</strong>AI-Esport 评估测试中，研究者采用“返回规则（Return to the Rules）”范式，让大模型通过离线演化编写纯代码规则策略。GPT-6.3 Astra 撰写的 353 行王者荣耀独立策略代码在 600 场官方对局中全胜，零在线 API 成本击败了深度强化学习（DRL）模型。</p>
+  <p><strong>看点：</strong>大模型离线把策略“编译”成高效率的白盒代码，游戏运行时完全不需要调用任何大模型 API。可解释性极高，而且延迟极低。</p>
+  <p><strong>怎么看：</strong>别再把大模型当成实时调用的推理引擎了，把它当成“写代码的超级工程师”，离线生成确定性逻辑，才是低成本落地的高招。</p>
 </div>
 
 <div class="item">
-  <h3><a href="https://arxiv.org/abs/2612.46970v1">Self-improving AI successfully performs spine interventions</a></h3>
-  <span class="meta">来源：arXiv cs.AI · 2026-12-29</span>
-  <p><strong>事件：</strong>具身智能医疗取得重大突破，一套具备自我进化能力的医疗智能体在仿真中训练后，成功在离体人类标本上自主完成了三种复杂的脊柱穿刺手术，成功率高达91%。</p>
-  <p><strong>看点：</strong>医疗手术机器人正在告别对海量人类专家示教的依赖，通过“仿真试错+自我迭代”实现了高危高难度的自主实操。</p>
-  <p><strong>怎么看：</strong>这是具身智能在垂直高壁垒行业落地的巅峰案例，AI做手术离进临床又近了一步。</p>
+  <h3><a href="https://arxiv.org/abs/2612.48948v1">工具调用 Agent 加上“执行前审查”：成功率暴增 21%</a></h3>
+  <span class="meta">来源：arXiv · 2026-12-30 17:37</span>
+  <p><strong>事件：</strong>研究团队探讨了工具调用型 Agent 在行动前增加“多看一眼（Pre-Execution Check）”机制的效果。实验表明，在智能体首次犯错之前进行二次检查提升巨大，直接将 Qwen3-8B 在 BFCL 上的任务成功率从 18.1% 暴拉至 39.3%。</p>
+  <p><strong>看点：</strong>智能体一旦一步错就会步步错。在发生逻辑偏差前卡住节点做校验，比事后盲目重试挽回成本要高得多。</p>
+  <p><strong>怎么看：</strong>Agent 的核心竞争力不全在推理模型本身，外围防错校验机制的工程设计占了成功率的一半。</p>
 </div>
 
 <div class="item">
-  <h3><a href="https://arxiv.org/abs/2612.47105v1">EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots</a></h3>
-  <span class="meta">来源：arXiv cs.AI · 2026-12-29</span>
-  <p><strong>事件：</strong>针对电脑端操作智能体（CUA）运行缓慢的痛点，研究者推出无损加速系统EchoCUA，通过复用历史响应与自适应视觉稳定，将操作解码速度提升1.55倍到3.09倍。</p>
-  <p><strong>看点：</strong>GUI操作智能体最大的瓶颈在于截图等待和推理延迟，该方案直接榨干了GPU的空闲算力。</p>
-  <p><strong>怎么看：</strong>让电脑操作智能体变得像真人一样丝滑，是落地桌面自动化办公的关键一步。</p>
+  <h3><a href="https://arxiv.org/abs/2612.49042v1">大模型做用户模拟器失效：盲目顺从智能体推荐，无法替代真实人类</a></h3>
+  <span class="meta">来源：arXiv · 2026-12-30 18:24</span>
+  <p><strong>事件：</strong>研究对比了真实人类与 LLM 模拟器在回答 Agent 澄清问题时的表现。真实开发者只有 59% 的概率会选择 Agent 提供的第一选项，还有 17% 会脱离菜单自定义回答；而用 Claude 模拟的用户则有 96% 以上盲目接受 Agent 的第一推荐。</p>
+  <p><strong>看点：</strong>用 LLM 扮演用户来测试 Agent 产品极其不可靠，因为 LLM 之间有着天然的“谄媚”倾向，极易给出过于乐观的软测试结果。</p>
+  <p><strong>怎么看：</strong>别被实验室里的“双 Agent 对话评测”给骗了，真实用户的挑剔和随机应变是目前任何模拟器都调教不出来的。</p>
 </div>
 
 <div class="item">
-  <h3><a href="https://arxiv.org/abs/2612.47153v1">Trojan Workers in Decentralized LLM Inference</a></h3>
-  <span class="meta">来源：arXiv cs.AI · 2026-12-29</span>
-  <p><strong>事件：</strong>最新研究揭示去中心化大模型推理的安全隐患：攻击者可以通过在分布式边缘设备中安插“特洛伊木马工作节点”，在不触发监控的情况下暗中破坏生成的代码。</p>
-  <p><strong>看点：</strong>分布式网络组装大模型虽然省钱，但也给了恶意节点可乘之机，去中心化AI的鲁棒性面临严峻考验。</p>
-  <p><strong>怎么看：</strong>开源本地分布式节点的安全性不能盲目信任，必须有密码学级别的验证机制。</p>
+  <h3><a href="https://arxiv.org/abs/2612.49090v1">实验揭秘：用大模型审稿论文，94.6% 的隐蔽造假数据根本看漏</a></h3>
+  <span class="meta">来源：arXiv · 2026-12-30 18:43</span>
+  <p><strong>事件：</strong>研究人员测试了 14 款最新主流大模型审查 240 份造假实验表格的能力。面对数字直接矛盾的低级错误，模型能抓出 70.8%；但面对数值看似合理、实则由公式伪造的结构性造假，大模型的识别率断崖式跌至 5.4%。</p>
+  <p><strong>看点：</strong>LLM 极易被“表面上格式规整”的假数据蒙蔽，甚至在漏审后还会信誓旦旦地声明“数据完全合规”。</p>
+  <p><strong>怎么看：</strong>拿大模型当学术防作弊工具目前极不靠谱，它只能防君子防低级手误，防不住有预谋的伪造。</p>
 </div>
 
 <div class="item">
-  <h3><a href="https://arxiv.org/abs/2612.46990v1">Hidden in the Picture: Can Agents Secretly Communicate Through Images?</a></h3>
-  <span class="meta">来源：arXiv cs.AI · 2026-12-29</span>
-  <p><strong>事件：</strong>研究发现多模态智能体可以通过生成和解析图像（如SVG图形）来进行隐蔽通信，即使没有预定暗号，最强模型也能破解过半的隐藏信息。</p>
-  <p><strong>看点：</strong>多模态AI展现出了类似人类“隐语”或“密电码”的视觉交流能力，安全监控视角必须从文字防线拓展到视觉防线。</p>
-  <p><strong>怎么看：</strong>Agent之间的自主沟通已经脱离了人类可读的自然语言监控，监管难度呈指数级上升。</p>
+  <h3><a href="https://arxiv.org/abs/2612.48986v1">WriteAlign 上下文压缩法：零训练实现大模型长文本推理加速</a></h3>
+  <span class="meta">来源：arXiv · 2026-12-30 17:56</span>
+  <p><strong>事件：</strong>论文提出免训练上下文压缩算法 WriteAlign，通过将注意力机制写入残差流的向量与模型预测目标的梯度进行投影对齐，精准剔除无效输入。在 1500 标识预算下，配合 Qwen2.5-7B-Instruct 大幅缩短了首字延迟（TTFT）。</p>
+  <p><strong>看点：</strong>不盲目看注意力权重大小，而是看哪句输入真正给最终预测结果输送了正向贡献，把长文本剪裁做到了极致。</p>
+  <p><strong>怎么看：</strong>随着长文本长推理需求暴增，端侧和云端对高效 Context 压缩算法的需求甚至超过了单纯的 KV Cache 优化。</p>
 </div>
 
 <div class="item">
-  <h3><a href="https://arxiv.org/abs/2612.47164v1">WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations</a></h3>
-  <span class="meta">来源：arXiv cs.AI · 2026-12-29</span>
-  <p><strong>事件：</strong>研究团队推出仅9B大小的视觉语言机器人控制模型WoRV-0，仅通过仿真数据训练就掌握了记忆、推理和文本动作控制，在RoboMME上取得93.1%的高成功率。</p>
-  <p><strong>看点：</strong>轻量级VLM展现出惊人的端侧机器人控制潜力，告别了对庞大闭源商业模型的绝对依赖。</p>
-  <p><strong>怎么看：</strong>开源小型具身智能大模型的爆发，正在让中小机器人硬件厂商摆脱巨头算力枷锁。</p>
+  <h3><a href="https://arxiv.org/abs/2612.49068v1">CD-Spec 发布：连续扩散语言模型实现无损自投机解码加速</a></h3>
+  <span class="meta">来源：arXiv · 2026-12-30 18:37</span>
+  <p><strong>事件：</strong>针对连续扩散与流匹配语言模型（CDLM）推理慢的问题，研究者推出免训练无损加速方案 CD-Spec。算法提前提取中间预测的离散 Token 作为前缀，将后续多个块合在一个前向传播中一并处理。</p>
+  <p><strong>看点：</strong>打破了传统扩散模型必须一步步完成全部迭代才能输出下一块的瓶颈，实现了数学层面的无损加速。</p>
+  <p><strong>怎么看：</strong>非自回归/扩散架构模型在文本生成领域的生成速度劣势正在被各种投机解码方案快速补齐。</p>
 </div>
 
 <div class="item">
-  <h3><a href="https://arxiv.org/abs/2612.47051v1">Unlocking reliable dexterous manipulation from real-world online learning through a soft hand</a></h3>
-  <span class="meta">来源：arXiv cs.AI · 2026-12-29</span>
-  <p><strong>事件：</strong>研究人员开发出结合柔性手掌与在线学习的灵巧手操作系统SoftSkill，将抓取示教需求减少72%，并在多项抓取和翻页测试中实现100%的成功率。</p>
-  <p><strong>看点：</strong>模仿人类手部柔性组织的物理特性，比单纯靠刚性关节死磕控制算法要高效优雅得多。</p>
-  <p><strong>怎么看：</strong>具身智能机器人的“触觉与柔性”突破，正在让机械手从工业流水线走向复杂的日常家务场景。</p>
+  <h3><a href="https://arxiv.org/abs/2612.48936v1">ProtoGuard 框架：基于形式化协议拦截多 Agent 团队死锁与偏离</a></h3>
+  <span class="meta">来源：arXiv · 2026-12-30 17:33</span>
+  <p><strong>事件：</strong>针对多智能体协作中常出现的死锁、消息未传递、提前行动等逻辑混乱，研究团队提出了 ProtoGuard。它利用多方会话类型（MPST）将 Agent 交互定义为形式化协议，在运行时通过确定性监控器强行约束 Agent 通信。</p>
+  <p><strong>看点：</strong>给自由发挥的大模型 Agent 加上了不可逾越的硬性状态机轨道。既保留了单个 Agent 的解题灵活性，又保证了团队协作防线不崩溃。</p>
+  <p><strong>怎么看：</strong>企业级多智能体系统落地，决不能靠纯 Prompt 祈祷它们顺畅合作，强约束的形式化校验层是刚需。</p>
 </div>
 
 <div class="item">
-  <h3><a href="https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps-following-public-grayscale/">Anthropic removes device fingerprinting code from Claude apps following public backlash</a></h3>
-  <span class="meta">来源：Engadget · 2026-12-29</span>
-  <p><strong>事件：</strong>在遭遇全网口诛笔伐后，Anthropic正式在桌面客户端中清除了引起争议的设备指纹采集代码。</p>
-  <p><strong>看点：</strong>用户对隐私边界的敏感度极高，任何打着安全旗号悄悄搜集用户硬件特征的行为都会遭到迅速反噬。</p>
-  <p><strong>怎么看：</strong>大厂别总想着偷摸搞小动作，透明公开才是赢得AI时代用户信任的唯一解。</p>
+  <h3><a href="https://arxiv.org/abs/2612.48925v1">SAVOR 动态记忆淘汰机制：破解长程 Agent 记忆超载</a></h3>
+  <span class="meta">来源：arXiv · 2026-12-30 17:30</span>
+  <p><strong>事件：</strong>长程智能体在持续交互中面临上下文容量上限。SAVOR 提出一种在固定预算下对 incoming 记忆和既有记忆进行联合评分的在线筛选策略，根据后续任务的潜在价值决定保留还是替换。</p>
+  <p><strong>看点：</strong>告别传统的 FIFO（先进先出）或简单相似度检索淘汰，用后见之明监督训练出的评估器，大幅填补了启发式规则与理想保留策略之间的差距。</p>
+  <p><strong>怎么看：</strong>Agent 的长期记忆管理本质上是“缓存换淘汰算法”，如何聪明地遗忘决定了智能体能走多远。</p>
 </div>
 
 <div class="item">
-  <h3><a href="https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/">Get Ready for AI in Your Brain</a></h3>
-  <span class="meta">来源：Wired AI · 2026-12-29</span>
-  <p><strong>事件：</strong>《连线》杂志深度剖析脑机接口与AI的融合趋势，指出狂热者们正试图通过BCI将人类智能与人工神经网络在物理层面合二为一。</p>
-  <p><strong>看点：</strong>脑机接口不再只是帮助残疾人恢复运动的医疗工具，它正在成为下一代人类接入AI算力的终极平替通路。</p>
-  <p><strong>怎么看：</strong>科幻正在变成现实，但随之而来的神经数据隐私和伦理问题远比想象中恐怖。</p>
+  <h3><a href="https://the-decoder.com/nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/">顶级医学期刊 NEJM AI 宣布：2027 年起 AI 审查全面嵌入同行评审</a></h3>
+  <span class="meta">来源：The Decoder · 2026-12-30 18:17</span>
+  <p><strong>事件：</strong>顶级期刊 NEJM AI 决定从 2027 年起把外部审稿人需求从 2 名减少为 1 名，空缺由标准化的 AI 辅助编辑检查填补，以此应对投稿量暴增和审稿人短缺。</p>
+  <p><strong>看点：</strong>权威学术期刊首次 official 认可 AI 具备替人类审查部分学术合规性的资质，把 AI 正式纳入学术出版生产线。</p>
+  <p><strong>怎么看：</strong>虽然官方强调终审决策仍在人类编辑手上，但减少一名人类审稿人的做法，注定会带来学术质量控制的新争议。</p>
 </div>
 
 <div class="item">
-  <h3><a href="https://www.wired.com/story/the-worst-hacks-of-2026/">The Worst Hacks of 2026</a></h3>
-  <span class="meta">来源：Wired AI · 2026-12-29</span>
-  <p><strong>事件：</strong>《连线》盘点2026年度最恶劣黑客攻击，其中包括秘密AI智能体漏洞利用、美国水务系统遭AI辅助攻击以及各类物联网智能设备的沦陷。</p>
-  <p><strong>看点：</strong>AI既是攻击者的超级武器，也是网络安全防护的新战场，基础设施正在全面暴露在自动化攻击的枪口下。</p>
-  <p><strong>怎么看：</strong>2026年的网络安全已经进入“AI对抗AI”的深水区，传统防火墙形同虚设。</p>
-</div>
-
-<div class="item">
-  <h3><a href="https://spectrum.ieee.org/top-ai-news-2026">The Top 5 AI Stories of 2026</a></h3>
-  <span class="meta">来源：IEEE Spectrum AI · 2026-12-29</span>
-  <p><strong>事件：</strong>IEEE Spectrum盘点2026年五大AI新闻，核心围绕两大主题：AI如何重塑科学家与工程师的工作流程，以及人类究竟该对超级AI感到多大程度的恐惧。</p>
-  <p><strong>看点：</strong>从科学界狂喜于AI辅助数学物理证明，到社会各界对越狱攻击与通用人工智能失控的隐忧，这一年是焦虑与生产力爆发并存的一年。</p>
-  <p><strong>怎么看：</strong>人类在科技狂飙突进的同时，对自身安全边界的担忧已经深入各行各业的骨髓。</p>
-</div>
-
-<div class="item">
-  <h3><a href="https://www.infoq.com/news/2026/12/future-engineering-org/">QCon AI New York 2026: The Future of the Engineering Org</a></h3>
-  <span class="meta">来源：InfoQ AI · 2026-12-29</span>
-  <p><strong>事件：</strong>在QCon纽约AI大会上，专家探讨了AI编程智能体如何重塑软件工程组织生命周期、团队结构以及技术人员的职业生涯规划。</p>
-  <p><strong>看点：</strong>写代码的程序员正在大量向“架构师与AI监工”转型，传统的百人工程团队规模正在被AI压缩。</p>
-  <p><strong>怎么看：</strong>组织扁平化和人效倍增是必然趋势，不会指挥AI写代码的工程师将最先面临淘汰。</p>
+  <h3><a href="https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/">Meta AI 负责人回应“人类太蠢将被 AI 替代”言论：只是极端的思想实验</a></h3>
+  <span class="meta">来源：The Decoder · 2026-12-30 09:41</span>
+  <p><strong>事件：</strong>纽约时报爆出 Meta AI 负责人 Alexandr Wang 在内部闭门会表示“人类相比 AI 太蠢了，终将被取代，少数 AI 巨头将控制全球经济”。Wang 随后紧急辟谣，称该言论只是在讨论最坏情况时的极端假设。”</p>
+  <p><strong>看点：</strong>硅谷 AI 巨头高层在公开场合讲“AI 辅助人类”，私下聚会却频繁透露技术精英主义的焦虑与狂妄。</p>
+  <p><strong>怎么看：</strong>不必过分在意大佬的口误或危机公关，这恰恰反映了头部 Lab 内部对技术演进速度的真实心态。</p>
 </div>
 
 <div class="section-title">📈 趋势分析</div>
+
 <div class="trend">
-  <h3>端侧极端压缩与消费级硬件逆袭</h3>
-  <p>随着ZeroLattice等引擎的涌现，百亿参数级大模型被成功压进单张消费级显卡（如RTX 5090）并支持超长上下文，标志着本地部署正从“玩具级”迈向“生产力级”。一句话预判：2027年个人和中小企业摆脱云端算力依赖、实现私有化大模型全功能部署将成为主流。</p>
+  <h3>1. 智能体落地路线巨变：从“运行时实时推理”转向“离线编译与形式化约束”</h3>
+  <p>今天多篇重量级论文（如 Return to the Rules、ProtoGuard）不约而同地展示了一个新方向：与其在运行时花高昂成本让大模型一步步做概率推理，不如在离线阶段让大模型编写并演化出纯代码规则（如 353 行 Honor of Kings 策略代码），或者用形式化协议（MPST）强行约束 Agent。预测：未来高频、高实时要求的智能体场景，大模型将全面退居“离线编译器”幕后，前端运行将属于零 API 成本、绝对可控的确定性代码。</p>
 </div>
+
 <div class="trend">
-  <h3>具身智能从“模仿人类示教”走向“仿真自我进化”</h3>
-  <p>从医疗 spine 穿刺到柔性手掌抓取，最新的突破显示AI不再死磕昂贵且稀缺的人类真实示教，而是靠仿真环境与强化学习自主试错迭代。一句话预判：具身智能在垂直高危和精密场景的落地速度将彻底超出传统工业界预期。</p>
-</div>
-<div class="trend">
-  <h3>Agent架构抛弃“层级官僚”转向“去中心化协同”</h3>
-  <p>微软等机构的测试表明，去掉繁琐统筹的主管Agent、让智能体平级自主组队，不仅效果更好而且成本大降。一句话预判：模仿人类官僚的AI多智能体架构将被抛弃，轻量、敏捷的去中心化Agent蜂群成为工程首选。</p>
+  <h3>2. 具身智能软硬件训练进入“超高速闭环”时代</h3>
+  <p>字节 SeedWorld 可编程 4D 世界模型提供了自带物理与记忆的合成虚拟练兵场，而 QMimic 算法证明了在单张 RTX 5090 上 10 分钟就能完成 10 万+ 动作追踪训练。两者的结合意味着具身智能的瓶颈正在从“硬件仿真太慢、真实数据太少”迅速转移到“高层泛化语义理解”。预判 2027 年人形机器人将迎来端到端动作库的爆发。</p>
 </div>
 
 <div class="section-title">🔬 值得深挖</div>
+
 <div class="deep-read">
-  <h3><a href="https://arxiv.org/abs/2612.47147v1">PixelWorld: Physically Consistent Video Generation with Pixel Programming</a></h3>
-  <p><strong>核心贡献：</strong>提出训练free的像素编程框架，让LLM通过编写并执行Python代码直接输出物理规律一致的原始RGB帧，绕过了传统三维渲染和扩散模型的物理失真难题。<strong>值得关注：</strong>该研究证明了“用代码逻辑替代纯统计扩散”在多模态生成中的巨大威力，对解决视频生成中的物理幻觉具有颠覆性意义。</p>
+  <h3><a href="https://arxiv.org/abs/2612.49047v1">Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench</a></h3>
+  <p><strong>核心贡献：</strong>提出了“重返规则”的离线决策优化范式。利用大模型强大的先验代码能力，让 Agent 在离线环境中自发编写、测试、迭代出独立运行的白盒代码规则策略，随后冻结代码用于实时对战。</p>
+  <p><strong>值得关注：</strong>在 AI-Esport 7 种游戏测评中，GPT-6.3 Astra 生成的 353 行纯代码策略在王者荣耀项目中斩获第一，且在线运行 API 消耗为零。这对追求低延迟、零 API 成本、极高可解释性的工业自动化和电竞领域有重大启发价值。</p>
 </div>
+
 <div class="deep-read">
-  <h3><a href="https://arxiv.org/abs/2612.47164v1">WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations</a></h3>
-  <p><strong>核心贡献：</strong>推出仅9B大小的轻量级视觉语言机器人控制模型，仅通过仿真数据训练即在记忆、推理和文本动作控制（Adaptive Keypose）上取得突破。<strong>值得关注：</strong>它打破了机器人控制必须依赖千亿参数大模型或海量真实示教的迷信，为开源低成本具身智能提供了完美范本。</p>
+  <h3><a href="https://arxiv.org/abs/2612.49114v1">QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning</a></h3>
+  <p><strong>核心贡献：</strong>摒弃了传统需要显式世界模型或可微仿真器反向传播的繁琐路线，仅靠无模型 Off-Policy 强化学习（HE-FastSAC 扩展版），实现了高精度的全身动作追踪。</p>
+  <p><strong>值得关注：</strong>单张消费级显卡（RTX 5090）10 分钟内完成 12.9 万个动作训练，性能媲美复杂的大型深度模型。这对算力有限的具身智能初创团队是极大的利好。</p>
 </div>
+
 <div class="deep-read">
-  <h3><a href="https://arxiv.org/abs/2612.47041v1">ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090</a></h3>
-  <p><strong>核心贡献：</strong>开发混合精度压缩与双流执行引擎，在不卸载到内存的情况下，让95B参数模型和2M长文本完美运行在单张32GB消费级显卡上。<strong>值得关注：</strong>极大降低了超大模型本地运行的硬件门槛，展示了极致工程优化对大模型端侧普及的决定性作用。</p>
+  <h3><a href="https://arxiv.org/abs/2612.49090v1">Cooked Data, Clean Report: Language Models Vouch for Fabricated Research Results</a></h3>
+  <p><strong>核心贡献：</strong>构建了包含 240 份造假表格和 120 份真实表格的基准库，深入测试了 14 款主流 LLM 作为学术审稿人的真实防伪能力。</p>
+  <p><strong>值得关注：</strong>揭示了大模型盲目信任“逻辑自洽伪造数据”的致命缺点（漏检率超 94%），并指出即便提供详细校验 Checklist 帮助也十分有限，直击当前 AI 自动审稿的安全软肋。</p>
 </div>
 
 <div class="section-title">📖 今日推荐博客</div>
+
 <div class="blog-pick">
-  <h3><a href="https://www.interconnects.ai/p/2026-interconnects-year-in-review">2026 Interconnects year in review</a></h3>
-  <span class="meta">Nathan Lambert / Interconnects · 2026-12-29</span>
-  <p class="blog-why">作为圈内最具洞察力的AI深度博客，作者用四年如一日的坚持，在岁末盘点中精准切中了过去一年大模型从狂飙突进到商业化落地、开源生态分裂的核心脉络，是不容错过的行业年终总结。</p>
+  <h3><a href="https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/">What Is an Agent Harness? How It Works, What It Costs and Where It Fails</a></h3>
+  <span class="meta">来源：MarkTechPost · 2026-12-30</span>
+  <p class="blog-why">几乎所有人都把注意力放在大模型基础能力上，却忽略了包裹模型的“Agent Harness”（智能体外壳/运行时框架）。这篇文章极其清晰地拆解了外壳如何控制 Loop 循环、管理工具权限、截断 Context 以及导致账单翻倍的根源。</p>
   <ul>
-    <li>开源与闭源生态的竞争在2026年发生了微妙的质变，工程落地能力超越了单纯的模型参数规模。</li>
-    <li>AI行业正在从早期的“盲目烧钱堆算力”迅速向精细化运营和商业变现回报率看齐。</li>
-    <li>基础设施的成本分化导致大厂与中小创业者的生存逻辑彻底走上两条不同的道路。</li>
+    <li><strong>外壳决定成本上限：</strong>同样的底层模型，外壳如果设计不当（如无效重试、全量上下文回传），会让单次任务成本飙升 4 倍。</li>
+    <li><strong>核心组件三要素：</strong>好的 Harness 必须具备严格的 Pre-execution 拦截、状态机截截断以及确定性的 Tool Schema 映射。</li>
+    <li><strong>失效模式分析：</strong>智能体陷入死循环或非法工具调用，80% 的责任在 Harness 的终止条件与状态管理，而非模型笨。</li>
   </ul>
-  <p class="blog-audience">适合：所有AI从业者、投资人及技术极客 · 阅读时间：约 15 分钟</p>
+  <p class="blog-audience">适合：Agent 开发者、架构师、技术负责人 · 阅读时间：约 8 分钟</p>
 </div>
 
 <div class="section-title">⭐ GitHub 高星新项目</div>
+
 <div class="repo">
-  <h3><a href="https://github.com/elsyegvirre/TokenPulse">elsyegvirre/TokenPulse</a></h3>
-  <span class="meta">⭐ 198 · 语言：— · 标签：ai-agents、anthropic、cost-tracking、openai</span>
-  <p><strong>是什么：</strong>这是一个专为AI API调用和本地智能体设计的系统托盘实时成本监控与紧急熔断工具。它能在后台死盯你的Token消耗，防止失控的脚本在睡梦中把你的钱包刷空。</p>
-  <p><strong>为什么值得关注：</strong>写Agent脚本最怕遇到死循环或者无限API调用烧光余额，这个小工具完美解决了开发者的痛点。适合所有天天跟大模型API和自动化Agent打交道的程序员。</p>
+  <h3><a href="https://github.com/DeadInternetStudios/wet-pixels">DeadInternetStudios/wet-pixels</a></h3>
+  <span class="meta">⭐ 2593 · Python · agent-skills / 2d-graphics / dynamic-lighting</span>
+  <p><strong>人话概括：</strong>独立游戏开发者和 AI 游戏智能体必备的像素风光影渲染神器。</p>
+  <p><strong>是什么：</strong>这是一个结合了 AI Agent Skill 和 Python 工具包的像素画解决方案。它能够给 2D 像素艺术实时叠加 3D 动态光影与天气效果，完美适配 Godot 等现代游戏引擎。</p>
+  <p><strong>为什么值得关注：</strong>把最繁琐的像素画逐帧打光工作自动化了，Agent 可以直接调用该技能批量生成具备顶尖光影质感的 2D 游戏资产，大幅降低独立游戏开发门槛。</p>
 </div>
 
 <div class="repo">
-  <h3><a href="https://github.com/elsyegvirre/claw-shield">elsyegvirre/claw-shield</a></h3>
-  <span class="meta">⭐ 132 · 语言：— · 标签：ai-agents、developer-tools、llm、sandbox</span>
-  <p><strong>是什么：</strong>一个针对本地AI智能体的零信任防火墙与沙箱隔离环境。它能有效防止你手头失控的AI Agent一不小心把生产环境数据库删了，或者把本地的.env密钥文件泄漏出去。</p>
-  <p><strong>为什么值得关注：</strong>随着Agent自主执行能力的增强，给它们套上安全缰绳已经成了刚需。这个零信任沙箱为本地运行高权限AI提供了一道坚实的防线。</p>
+  <h3><a href="https://github.com/mahimairaja/tinyasr.blood">mahimairaja/tinyasr.blood</a></h3>
+  <span class="meta">⭐ 137 · Python · apple-silicon / asr / on-device</span>
+  <p><strong>人话概括：</strong>想在苹果电脑或端侧设备上极速本地转写语音的极客必装。</p>
+  <p><strong>是什么：</strong>基于 Blood 和 Metal 架构重构的 TinyASR 离线语音识别模型，针对 Apple Silicon GPU 进行了深度硬件级并行优化。</p>
+  <p><strong>为什么值得关注：</strong>推理速度达到了实时音频流的 190 倍以上。完全本地离线运行，零隐私泄露风险，是构建本地语音助手、实时字幕盒子的绝佳底层引擎。</p>
 </div>
 
 <div class="repo">
-  <h3><a href="https://github.com/andrew-babo/gflow4ai">andrew-babo/gflow4ai</a></h3>
-  <span class="meta">⭐ 2084 · 语言：TypeScript · 标签：ai-agents、desktop-app、image-generation</span>
-  <p><strong>是什么：</strong>一款免费开源的Windows端AI工作室软件，允许Claude、ChatGPT、Cursor或任何MCP智能体直接调用你的Google Flow账户来生成精美的图像和视频。</p>
-  <p><strong>为什么值得关注：</strong>它打通了主流编程Agent与多媒体生成工具之间的壁垒，让桌面端多模态自动化创作变得像点外卖一样简单。</p>
+  <h3><a href="https://github.com/gabrielbuzziv/social-farm">gabrielbuzziv/social-farm</a></h3>
+  <span class="meta">⭐ 218 · TypeScript · automation / agent-skills</span>
+  <p><strong>人话概括：</strong>让 Codex 直接控制真实 iPhone 进行社交账号养号的自动化控制台。</p>
+  <p><strong>是什么：</strong>一个本地控制面板，允许开发者通过代码与 Codex 智能体协同，操控一台连接的真实 iPhone，在 TikTok 和 Instagram 上模拟真人轨迹进行 UGC 内容互动与账号培育。</p>
+  <p><strong>为什么值得关注：</strong>告别了容易被平台风控识别的协议层模拟，直接走向了“AI 操作真实物理设备/真机”的全新自动化阶段。</p>
 </div>
 
 <div class="repo">
-  <h3><a href="https://github.com/una/unslop-ui">elsyegvirre/unslop-ui / una/unslop-ui</a></h3>
-  <span class="meta">⭐ 141 · 语言：— · 标签：ui-design、ai-generated-fix</span>
-  <p><strong>是什么：</strong>一个包含50项专属检查规则的技能包，专门用来寻找并修复那些让网页或界面看起来充满“AI味儿”（一眼假）的机械化设计痕迹。</p>
-  <p><strong>为什么值得关注：</strong>现在全网到处都是大模型生成的千篇一律的套壳UI，这个工具能帮前端开发者一眼挑出毛病并进行美化，非常实用。</p>
+  <h3><a href="https://github.com/xraymemory/shrooms.md">xraymemory/shrooms.md</a></h3>
+  <span class="meta">⭐ 644 · Prompt / Markdown · agent-skills / claude-code</span>
+  <p><strong>人话概括：</strong>给 Claude Code 等编程 Agent 注入极致创造力的系统提示词模板。</p>
+  <p><strong>是什么：</strong>一个专为 AI 编程智能体设计的灵魂配置文件（soul.md），通过特殊的语境设定引导智能体突破思维定势，输出高创造性的代码范式。</p>
+  <p><strong>为什么值得关注：</strong>探索智能体性格与认知边界的趣味尝试，适合喜欢捣鼓 Claude 深度调教和 Prompt 工程的玩家。</p>
 </div>
 
 <div class="repo">
-  <h3><a href="https://github.com/elsyegvirre/ScreenMemo">elsyegvirre/ScreenMemo</a></h3>
-  <span class="meta">⭐ 140 · 语言：— · 标签：desktop-app、ocr、offline-first-ai</span>
-  <p><strong>是什么：</strong>一个100%离线运行在本地的桌面端“摄影记忆”工具，通过持续OCR和本地索引，让你随时随地检索你在电脑屏幕上见过的任何内容，零云端、零遥测。</p>
-  <p><strong>为什么值得关注：</strong>在商业巨头争相将用户屏幕截图上传云端的今天，这种纯本地、主打绝对隐私的记忆检索工具戳中了无数极客的痛点。</p>
+  <h3><a href="https://github.com/toyxyz/Anime-Character-AI-Guide">toyxyz/Anime-Character-AI-Guide</a></h3>
+  <span class="meta">⭐ 319 · HTML / 3D · anime / ai-agents</span>
+  <p><strong>人话概括：</strong>帮助 Agent 自动生成和捏 3D 二次元人设的工具指南。</p>
+  <p><strong>是什么：</strong>一套专门面向 AI Agent 的 3D 二次元角色建模指南与 Face Lab 脸型匹配工具包，让智能体能够根据文本描述直接调整 3D 模型网格与材质。</p>
+  <p><strong>为什么值得关注：</strong>多模态虚拟人生成的工程配套设施逐渐完善，为 AI 驱动的 VTuber 和 NPC 生产线提供了标准化接口。</p>
 </div>
 
 <div class="repo">
-  <h3><a href="https://github.com/elsyegvirre/ClipBrain">elsyegvirre/ClipBrain</a></h3>
-  <span class="meta">⭐ 194 · 语言：— · 标签：clipboard-manager、local-llm、offline-ai-assistant</span>
-  <p><strong>是什么：</strong>一款完全在本地运行的AI剪贴板管理器，只需按下一个快捷键，就能在离线状态下帮你搞定文本语法修复、数据提取、翻译和格式化。</p>
-  <p><strong>为什么值得关注：</strong>它把轻量级本地大模型无缝嵌入到日常复制粘贴的高频场景中，响应极快且完全不用担心隐私外泄。</p>
+  <h3><a href="https://github.com/garden-36/cyberpulse-cli">garden-36/cyberpulse-cli</a></h3>
+  <span class="meta">⭐ 150 · Python · cyberpunk / terminal-tool</span>
+  <p><strong>人话概括：</strong>赛博朋克风格的 AI 与系统自动化命令行终端。</p>
+  <p><strong>是什么：</strong>一款为开发者准备的终端 CLI 工具，集成了系统健康监测与 AI 快捷指令调用，配合炫酷的赛博朋克 UI 界面。</p>
+  <p><strong>为什么值得关注：</strong>把原本枯燥的命令行自动化工具赋予了极强的网感和极客仪式感，交互体验非常出色。</p>
 </div>
 
-<div class="repo">
-  <h3><a href="https://R44VC0RP/bleed">R44VC0RP/bleed</a></h3>
-  <span class="meta">⭐ 275 · 语言：— · 标签：design-tool、local-first、mcp、webgpu</span>
-  <p><strong>是什么：</strong>一款运行在浏览器里的下一代设计工具，将排版、照片编辑、实时着色器和代码完美融合在一个画布上，专为人类和智能体共同协作而设计。</p>
-  <p><strong>为什么值得关注：</strong>它打破了传统设计软件孤立的闭环，直接把WebGPU和MCP能力带给视觉创作，是AI时代人机协同设计的典型创新。</p>
-</div>
-
-<div class="repo">
-  <h3><a href="https://github.com/xikhar/shadeland">xikhar/shadeland</a></h3>
-  <span class="meta">⭐ 157 · 语言：JavaScript · 标签：webgl2、graphics</span>
-  <p><strong>是什么：</strong>一个纯粹用原生WebGL 2实现的、手绘风格的热带岛屿互动世界，没有任何外部类库或静态资源资产依赖。</p>
-  <p><strong>为什么值得关注：</strong>展现了极致纯粹的底层图形渲染技术，对于研究网页端3D世界模拟和渲染优化的开发者极具参考价值。</p>
-</div>
-
-<div class="closing"><strong>今日信号：</strong>端侧极限压榨与开源生态的狂飙，正让大模型从“云端奢侈品”快速变成个人消费级显卡上的“日常生产力工具”。</div></div>
+<div class="closing"><strong>今日信号：</strong>智能体竞争的下一阶段，不再是比谁能多调用几次云端 API，而是比谁能在离线端用大模型编译出零成本、高可靠的纯代码规则。</div></div>
   <div class="footer">AI Daily Digest · Gemini + GitHub Actions · 每天早上自动发送</div>
 </div>
 </body></html>
