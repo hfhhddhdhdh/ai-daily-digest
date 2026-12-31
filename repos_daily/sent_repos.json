@@ -1,14 +1,5 @@
 {
   "repos": {
-    "gary23w/f-ck_data_brokers": "2026-11-30",
-    "flint63-code/gitdesk-windows": "2026-11-30",
-    "loris-593/notebook-fan-control-windows": "2026-11-30",
-    "riven-639/windows-dwm-blur-glass-customizer": "2026-11-30",
-    "sol1560/captae": "2026-11-30",
-    "leaf7684/windows-modern-media-player": "2026-11-30",
-    "ash793318/windows-hardware-monitor": "2026-11-30",
-    "wquguru/cicada": "2026-11-30",
-    "red2076-arch/waifu2x-image-upscaler-windows": "2026-11-30",
     "quixiai/nvdriver": "2026-12-01",
     "readmet3xt-lab/foxhound": "2026-12-01",
     "nwflower/reims-go": "2026-12-01",
@@ -231,7 +222,15 @@
     "constantterm/gln": "2026-12-30",
     "pbakaus/impeccable": "2026-12-30",
     "fogtsuchikage/lossless-scaling-desktop": "2026-12-30",
-    "eddizege/nobody": "2026-12-30"
+    "eddizege/nobody": "2026-12-30",
+    "deadinternetstudios/wet-pixels": "2026-12-31",
+    "physicsdolphin/nv-uefi-unlocker": "2026-12-31",
+    "togg53192-cmd/jailbreaks": "2026-12-31",
+    "infiniflow/ragflow": "2026-12-31",
+    "spynovastaple/lossless-scaling-desktop": "2026-12-31",
+    "windysha/windroid": "2026-12-31",
+    "firecrawl/firecrawl": "2026-12-31",
+    "anhao/ai-pose-gallery-zh": "2026-12-31"
   },
   "videos": {
     "BV1Ui1uzBELM": "2026-12-01",
