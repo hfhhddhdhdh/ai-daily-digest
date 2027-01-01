@@ -1,12 +1,5 @@
 {
   "repos": {
-    "quixiai/nvdriver": "2026-12-01",
-    "readmet3xt-lab/foxhound": "2026-12-01",
-    "nwflower/reims-go": "2026-12-01",
-    "kite725/doom-engine-windows": "2026-12-01",
-    "ivory-73/cyberpunk-2077-modding-framework": "2026-12-01",
-    "forge2104/subnautica-multiplayer-mod": "2026-12-01",
-    "wispbyte-28/mesh-network-vpn-windows": "2026-12-01",
     "wangdev0/ebti": "2026-12-02",
     "lobomfz/victory-xmem": "2026-12-02",
     "n8n-io/nod": "2026-12-02",
@@ -230,10 +223,16 @@
     "spynovastaple/lossless-scaling-desktop": "2026-12-31",
     "windysha/windroid": "2026-12-31",
     "firecrawl/firecrawl": "2026-12-31",
-    "anhao/ai-pose-gallery-zh": "2026-12-31"
+    "anhao/ai-pose-gallery-zh": "2026-12-31",
+    "mino-minomushi/natupy": "2027-01-01",
+    "colombo-77/trapman": "2027-01-01",
+    "anomalyco/bleed": "2027-01-01",
+    "farrashaykar/not-just-x": "2027-01-01",
+    "anomalyco/switchblade": "2027-01-01",
+    "affpapa/kaban": "2027-01-01",
+    "xraymemory/shrooms.md": "2027-01-01"
   },
   "videos": {
-    "BV1Ui1uzBELM": "2026-12-01",
     "BV1ma1zzXEia": "2026-12-02",
     "BV1Nby6zQEAy": "2026-12-04",
     "BV16tkkzGES2": "2026-12-05",
@@ -245,6 +244,7 @@
     "BV18GyPzdEiH": "2026-12-12",
     "BV1hamdz1EEQ": "2026-12-18",
     "BV1WiUvzLE1o": "2026-12-19",
-    "BV1Vy1kzGEqE": "2026-12-20"
+    "BV1Vy1kzGEqE": "2026-12-20",
+    "BV1BP2azXEuw": "2027-01-01"
   }
 }
